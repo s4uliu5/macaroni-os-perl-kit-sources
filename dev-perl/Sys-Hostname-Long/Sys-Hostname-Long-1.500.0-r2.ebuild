@@ -1,0 +1,19 @@
+# Distributed under the terms of the GNU General Public License v2
+
+EAPI=7
+
+DIST_AUTHOR=SCOTT
+DIST_VERSION=1.5
+inherit perl-module
+
+DESCRIPTION="Try every conceivable way to get full hostname"
+
+SLOT="0"
+KEYWORDS="*"
+
+src_install() {
+	perl-module_src_install
+	rm "${ED}${VENDOR_LIB}"/Sys/Hostname/testall.pl || die
+	dodoc testall.pl
+	docompress -x /usr/share/doc/${PF}/testall.pl
+}

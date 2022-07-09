@@ -1,0 +1,19 @@
+# Distributed under the terms of the GNU General Public License v2
+
+EAPI=7
+
+DIST_AUTHOR=CJM
+DIST_VERSION=2.000
+inherit perl-module
+
+DESCRIPTION='Case preserving but case insensitive hash table'
+SLOT="0"
+KEYWORDS="*"
+
+RDEPEND="
+	virtual/perl-Carp
+"
+BDEPEND="${RDEPEND}
+	virtual/perl-ExtUtils-MakeMaker
+	test? ( >=virtual/perl-Test-Simple-0.880.0 )
+"

@@ -1,0 +1,21 @@
+# Distributed under the terms of the GNU General Public License v2
+
+EAPI=7
+
+DIST_AUTHOR=DJHD
+DIST_VERSION=0.0801
+inherit perl-module
+
+DESCRIPTION="Interface to Sphinx-II speech recognition"
+
+SLOT="0"
+KEYWORDS="*"
+
+RDEPEND="app-accessibility/sphinx2"
+DEPEND="${RDEPEND}"
+BDEPEND="${RDEPEND}"
+
+src_configure() {
+	local myconf="--sphinx-prefix=/usr"
+	perl-module_src_configure
+}

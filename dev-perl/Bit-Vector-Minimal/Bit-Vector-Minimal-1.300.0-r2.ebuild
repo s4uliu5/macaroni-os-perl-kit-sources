@@ -1,0 +1,16 @@
+# Distributed under the terms of the GNU General Public License v2
+
+EAPI=7
+
+DIST_AUTHOR=TMTM
+DIST_VERSION=1.3
+inherit perl-module
+
+DESCRIPTION="Object-oriented wrapper around vec()"
+
+SLOT="0"
+KEYWORDS="*"
+PERL_RM_FILES=(
+	"t/pod.t"
+	"t/pod-coverage.t"
+)

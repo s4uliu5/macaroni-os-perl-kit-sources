@@ -1,0 +1,18 @@
+# Distributed under the terms of the GNU General Public License v2
+
+EAPI=7
+
+DIST_AUTHOR=INGY
+DIST_VERSION=0.38
+inherit perl-module
+
+DESCRIPTION="See Your Data in the Nude"
+SLOT="0"
+KEYWORDS="*"
+
+RDEPEND="
+	>=dev-perl/YAML-PP-0.18.0
+"
+BDEPEND="${RDEPEND}
+	virtual/perl-ExtUtils-MakeMaker
+"

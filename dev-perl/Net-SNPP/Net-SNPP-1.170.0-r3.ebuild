@@ -1,0 +1,18 @@
+# Distributed under the terms of the GNU General Public License v2
+
+EAPI=7
+
+DIST_AUTHOR=TOBEYA
+DIST_VERSION=1.17
+DIST_EXAMPLES=( "bin/*" )
+inherit perl-module
+
+DESCRIPTION="libnet SNPP component"
+
+SLOT="0"
+KEYWORDS="*"
+
+RDEPEND="virtual/perl-libnet"
+BDEPEND="${RDEPEND}"
+
+PATCHES=("${FILESDIR}/${PN}-1.17-dummy-timeout.patch")

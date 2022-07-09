@@ -1,0 +1,13 @@
+# Distributed under the terms of the GNU General Public License v2
+
+EAPI=7
+
+DIST_AUTHOR=JHI
+DIST_VERSION=3.28
+inherit perl-module
+
+DESCRIPTION="Perl extension for approximate string matching (fuzzy matching)"
+
+LICENSE="|| ( Artistic-2 LGPL-2 )"
+SLOT="0"
+KEYWORDS="*"

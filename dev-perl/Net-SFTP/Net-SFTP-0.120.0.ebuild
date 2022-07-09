@@ -1,0 +1,21 @@
+# Distributed under the terms of the GNU General Public License v2
+
+EAPI=7
+
+DIST_AUTHOR=LKINLEY
+DIST_VERSION=0.12
+DIST_EXAMPLES=("eg/*")
+inherit perl-module
+
+DESCRIPTION="Secure File Transfer Protocol client"
+
+SLOT="0"
+KEYWORDS="*"
+
+RDEPEND="
+	>=dev-perl/Math-Int64-0.540.0
+	>=dev-perl/Net-SSH-Perl-2.120.0
+"
+BDEPEND="${RDEPEND}
+	virtual/perl-ExtUtils-MakeMaker
+"

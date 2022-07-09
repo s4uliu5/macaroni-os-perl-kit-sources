@@ -1,0 +1,25 @@
+# Distributed under the terms of the GNU General Public License v2
+
+EAPI=7
+
+DIST_AUTHOR=ETHER
+DIST_VERSION=0.003
+inherit perl-module
+
+DESCRIPTION="Provide information on conflicts for Module::Runtime"
+SLOT="0"
+KEYWORDS="*"
+
+RDEPEND="
+	dev-perl/Dist-CheckConflicts
+	dev-perl/Module-Runtime
+"
+BDEPEND="${RDEPEND}
+	virtual/perl-ExtUtils-MakeMaker
+	virtual/perl-Module-Metadata
+	test? (
+		virtual/perl-File-Spec
+		>=virtual/perl-Test-Simple-0.880.0
+		virtual/perl-if
+	)
+"

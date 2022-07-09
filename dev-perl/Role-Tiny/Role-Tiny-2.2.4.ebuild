@@ -1,0 +1,22 @@
+# Distributed under the terms of the GNU General Public License v2
+
+EAPI=7
+
+DIST_AUTHOR=HAARG
+DIST_VERSION=2.002004
+inherit perl-module
+
+DESCRIPTION="Roles: a nouvelle cuisine portion size slice of Moose"
+
+SLOT="0"
+KEYWORDS="*"
+
+RDEPEND="
+	>=virtual/perl-Exporter-5.570.0
+	!<dev-perl/Moo-0.9.14
+"
+BDEPEND="${RDEPEND}
+	test? (
+		>=virtual/perl-Test-Simple-0.880.0
+	)
+"

@@ -1,0 +1,28 @@
+# Distributed under the terms of the GNU General Public License v2
+
+EAPI=7
+
+DIST_AUTHOR=PERIGRIN
+DIST_VERSION=0.57
+inherit perl-module
+
+DESCRIPTION="SAX2 XML Writer"
+
+SLOT="0"
+KEYWORDS="*"
+
+RDEPEND="
+	>=virtual/perl-Encode-2.120.0
+	>=dev-perl/XML-Filter-BufferText-1.0.0
+	>=dev-perl/XML-SAX-Base-1.10.0
+	>=dev-perl/XML-NamespaceSupport-1.40.0
+	>=dev-libs/libxml2-2.4.1
+"
+BDEPEND="${RDEPEND}
+	virtual/perl-ExtUtils-MakeMaker
+	test? (
+		virtual/perl-File-Spec
+		virtual/perl-IO
+		>=virtual/perl-Test-Simple-0.400.0
+	)
+"

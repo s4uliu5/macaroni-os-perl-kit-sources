@@ -1,0 +1,19 @@
+# Distributed under the terms of the GNU General Public License v2
+
+EAPI=7
+
+DIST_AUTHOR=GAAS
+DIST_VERSION=2.10
+DIST_SECTION=GAAS
+inherit perl-module
+
+DESCRIPTION="String manipulation for Unicode strings"
+
+SLOT="0"
+KEYWORDS="*"
+
+RDEPEND="
+	>=virtual/perl-MIME-Base64-2.110.0
+"
+BDEPEND="${RDEPEND}
+"

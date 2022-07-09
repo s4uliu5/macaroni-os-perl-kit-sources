@@ -1,0 +1,18 @@
+# Distributed under the terms of the GNU General Public License v2
+
+EAPI=7
+
+DIST_AUTHOR=CHORNY
+DIST_VERSION=0.23
+inherit perl-module
+
+DESCRIPTION="Perl extension to detect on which Linux distribution we are running"
+
+SLOT="0"
+KEYWORDS="*"
+
+RDEPEND=""
+BDEPEND="${RDEPEND}
+	dev-perl/Module-Build
+	test? ( virtual/perl-Test-Simple )
+"

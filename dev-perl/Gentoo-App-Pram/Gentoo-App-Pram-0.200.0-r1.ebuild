@@ -1,0 +1,31 @@
+# Distributed under the terms of the GNU General Public License v2
+
+EAPI=7
+
+DIST_AUTHOR=MONSIEURP
+DIST_VERSION=0.200000
+inherit perl-module
+
+DESCRIPTION="Tool to merge PRs from the Gentoo Github repository"
+HOMEPAGE="https://github.com/monsieurp/Gentoo-App-Pram"
+SLOT="0"
+KEYWORDS="*"
+
+RDEPEND="
+	dev-vcs/git
+	virtual/perl-Encode
+	dev-perl/File-Which
+	dev-perl/Net-SSLeay
+	dev-perl/IO-Socket-SSL
+	virtual/perl-File-Temp
+	virtual/perl-HTTP-Tiny
+	virtual/perl-Getopt-Long
+	virtual/perl-Term-ANSIColor
+	!app-portage/pram
+"
+BDEPEND="${RDEPEND}
+	dev-perl/Module-Build-Tiny
+	test? (
+		virtual/perl-Test-Simple
+	)
+"

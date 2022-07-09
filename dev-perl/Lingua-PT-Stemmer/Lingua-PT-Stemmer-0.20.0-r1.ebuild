@@ -1,0 +1,12 @@
+# Distributed under the terms of the GNU General Public License v2
+
+EAPI=7
+
+DIST_AUTHOR=NEILB
+DIST_VERSION=0.02
+inherit perl-module
+
+DESCRIPTION="Portuguese language stemming"
+
+SLOT="0"
+KEYWORDS="*"

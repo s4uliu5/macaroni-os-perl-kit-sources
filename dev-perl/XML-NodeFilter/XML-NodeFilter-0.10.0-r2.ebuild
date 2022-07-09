@@ -1,0 +1,12 @@
+# Distributed under the terms of the GNU General Public License v2
+
+EAPI=7
+
+DIST_AUTHOR=PHISH
+DIST_VERSION=0.01
+inherit perl-module
+
+DESCRIPTION="Generic XML::NodeFilter Class"
+
+SLOT="0"
+KEYWORDS="*"

@@ -1,0 +1,17 @@
+# Distributed under the terms of the GNU General Public License v2
+
+EAPI=7
+
+DIST_AUTHOR=RURBAN
+DIST_VERSION=0.03
+inherit perl-module
+
+DESCRIPTION="Temporarily set Config or XSConfig values"
+SLOT="0"
+KEYWORDS="*"
+LICENSE="Artistic-2"
+
+src_test() {
+	perl_rm_files t/pod-coverage.t t/pod.t t/manifest.t
+	perl-module_src_test
+}

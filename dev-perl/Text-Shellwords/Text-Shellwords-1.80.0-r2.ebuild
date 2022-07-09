@@ -1,0 +1,12 @@
+# Distributed under the terms of the GNU General Public License v2
+
+EAPI=7
+
+DIST_AUTHOR=LDS
+DIST_VERSION=1.08
+inherit perl-module
+
+DESCRIPTION="Parse text and return a set of tokens using the same rules as the Unix shell"
+
+SLOT="0"
+KEYWORDS="*"

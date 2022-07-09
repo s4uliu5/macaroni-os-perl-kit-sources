@@ -1,0 +1,11 @@
+# Distributed under the terms of the GNU General Public License v2
+
+EAPI=7
+
+DIST_AUTHOR=CALLAHAN
+DIST_VERSION=0.1
+inherit perl-module
+
+DESCRIPTION="Generate probabilities and quantiles from statistical functions"
+SLOT="0"
+KEYWORDS="*"

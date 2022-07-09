@@ -1,0 +1,32 @@
+# Distributed under the terms of the GNU General Public License v2
+
+EAPI=7
+
+DIST_AUTHOR=DAGOLDEN
+DIST_VERSION=1.01
+DIST_EXAMPLES=( 'examples/*' )
+inherit perl-module
+
+DESCRIPTION="Replaces random number generation with non-random number generation"
+
+LICENSE="Apache-2.0"
+SLOT="0"
+KEYWORDS="*"
+IUSE="minimal"
+
+RDEPEND="
+	virtual/perl-Carp
+"
+BDEPEND="${RDEPEND}
+	>=virtual/perl-ExtUtils-MakeMaker-6.170.0
+	test? (
+		!minimal? (
+			virtual/perl-CPAN-Meta
+			>=virtual/perl-CPAN-Meta-Requirements-2.120.900
+		)
+		virtual/perl-File-Spec
+		virtual/perl-Scalar-List-Utils
+		virtual/perl-Test-Simple
+		virtual/perl-version
+	)
+"

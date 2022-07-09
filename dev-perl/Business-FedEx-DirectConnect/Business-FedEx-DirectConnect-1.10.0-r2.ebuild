@@ -1,0 +1,16 @@
+# Distributed under the terms of the GNU General Public License v2
+
+EAPI=7
+
+DIST_AUTHOR=JPOWERS
+DIST_VERSION=1.01
+inherit perl-module
+
+DESCRIPTION="Interface to FedEx Ship Manager Direct"
+
+SLOT="0"
+KEYWORDS="*"
+
+RDEPEND="dev-perl/libwww-perl
+	dev-perl/Tie-StrictHash"
+BDEPEND="${RDEPEND}"

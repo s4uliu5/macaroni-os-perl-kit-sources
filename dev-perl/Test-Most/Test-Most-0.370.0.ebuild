@@ -1,0 +1,25 @@
+# Distributed under the terms of the GNU General Public License v2
+
+EAPI=7
+
+DIST_AUTHOR=OVID
+DIST_VERSION=0.37
+inherit perl-module
+
+DESCRIPTION="Most commonly needed test functions and features"
+
+SLOT="0"
+KEYWORDS="*"
+
+RDEPEND="
+	>=dev-perl/Exception-Class-1.140.0
+	>=dev-perl/Test-Deep-0.119.0
+	>=dev-perl/Test-Differences-0.640.0
+	>=dev-perl/Test-Exception-0.430.0
+	>=virtual/perl-Test-Harness-3.350.0
+	>=virtual/perl-Test-Simple-1.302.47
+	>=dev-perl/Test-Warn-0.300.0
+"
+BDEPEND="${RDEPEND}
+	virtual/perl-ExtUtils-MakeMaker
+"

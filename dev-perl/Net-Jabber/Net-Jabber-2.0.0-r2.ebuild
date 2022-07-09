@@ -1,0 +1,25 @@
+# Distributed under the terms of the GNU General Public License v2
+
+EAPI=7
+
+DIST_AUTHOR=REATMON
+DIST_VERSION=2.0
+inherit perl-module
+
+DESCRIPTION="Jabber Perl library"
+
+SLOT="0"
+KEYWORDS="*"
+IUSE=""
+
+RDEPEND="
+	dev-perl/XML-Stream
+	dev-perl/Net-XMPP
+	dev-perl/Digest-SHA1
+"
+BDEPEND="${RDEPEND}"
+
+PATCHES=(
+	"${FILESDIR}/${PN}-2.0-no-dot-inc.patch"
+	"${FILESDIR}/${PN}-2.0-hash.patch"
+)

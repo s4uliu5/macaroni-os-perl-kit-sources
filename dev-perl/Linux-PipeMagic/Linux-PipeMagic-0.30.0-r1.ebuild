@@ -1,0 +1,19 @@
+# Distributed under the terms of the GNU General Public License v2
+
+EAPI=7
+
+DIST_AUTHOR=DLAMBLEY
+DIST_VERSION=0.03
+inherit perl-module
+
+DESCRIPTION="Perl extension to use the zero copy IO syscalls"
+SLOT="0"
+KEYWORDS="*"
+
+RDEPEND=""
+BDEPEND="${RDEPEND}
+	virtual/perl-ExtUtils-MakeMaker
+	test? (
+		dev-perl/File-Slurp
+	)
+"

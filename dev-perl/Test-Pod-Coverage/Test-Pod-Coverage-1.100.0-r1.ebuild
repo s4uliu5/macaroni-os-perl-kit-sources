@@ -1,0 +1,24 @@
+# Distributed under the terms of the GNU General Public License v2
+
+EAPI=7
+
+DIST_AUTHOR=NEILB
+DIST_VERSION=1.10
+inherit perl-module
+
+DESCRIPTION="Check for pod coverage in your distribution"
+LICENSE="Artistic-2"
+SLOT="0"
+KEYWORDS="*"
+
+RDEPEND="
+	virtual/perl-Test-Simple
+	dev-perl/Pod-Coverage"
+BDEPEND="${RDEPEND}
+	virtual/perl-ExtUtils-MakeMaker
+"
+
+src_test() {
+	perl_rm_files t/pod.t
+	perl-module_src_test
+}

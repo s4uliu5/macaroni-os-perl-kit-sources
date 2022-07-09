@@ -1,0 +1,23 @@
+# Distributed under the terms of the GNU General Public License v2
+
+EAPI=7
+
+DIST_AUTHOR=INGY
+DIST_VERSION=0.46
+inherit perl-module
+
+DESCRIPTION="Boolean support for Perl"
+
+SLOT="0"
+KEYWORDS="*"
+
+RDEPEND=""
+BDEPEND="${RDEPEND}
+	virtual/perl-ExtUtils-MakeMaker
+	test? ( dev-perl/JSON-MaybeXS )
+"
+
+src_test() {
+	perl_rm_files t/author-pod-syntax.t
+	perl-module_src_test
+}

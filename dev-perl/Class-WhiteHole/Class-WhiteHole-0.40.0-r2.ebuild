@@ -1,0 +1,12 @@
+# Distributed under the terms of the GNU General Public License v2
+
+EAPI=7
+
+DIST_AUTHOR=MSCHWERN
+DIST_VERSION=0.04
+inherit perl-module
+
+DESCRIPTION="base class to treat unhandled method calls as errors"
+
+SLOT="0"
+KEYWORDS="*"

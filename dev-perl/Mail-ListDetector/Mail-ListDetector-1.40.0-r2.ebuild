@@ -1,0 +1,19 @@
+# Distributed under the terms of the GNU General Public License v2
+
+EAPI=7
+
+DIST_AUTHOR=MSTEVENS
+DIST_VERSION=1.04
+inherit perl-module
+
+DESCRIPTION="Perl extension for detecting mailing list messages"
+
+SLOT="0"
+KEYWORDS="*"
+
+RDEPEND="
+	dev-perl/URI
+	dev-perl/Email-Valid
+	dev-perl/Email-Abstract
+"
+BDEPEND="${RDEPEND}"

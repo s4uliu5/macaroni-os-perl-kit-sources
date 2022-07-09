@@ -1,0 +1,19 @@
+# Distributed under the terms of the GNU General Public License v2
+
+EAPI=7
+
+DIST_AUTHOR=SAMTREGAR
+DIST_VERSION=0.07
+inherit perl-module
+
+DESCRIPTION="HTML::Template extension adding expression support"
+
+SLOT="0"
+KEYWORDS="*"
+
+RDEPEND="
+	>=dev-perl/HTML-Template-2.800.0
+	dev-perl/Parse-RecDescent
+"
+BDEPEND="${RDEPEND}
+"

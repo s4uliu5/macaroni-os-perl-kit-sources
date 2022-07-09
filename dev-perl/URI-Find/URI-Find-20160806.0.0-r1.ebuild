@@ -1,0 +1,22 @@
+# Distributed under the terms of the GNU General Public License v2
+
+EAPI=7
+
+DIST_AUTHOR=MSCHWERN
+DIST_VERSION=20160806
+inherit perl-module
+
+DESCRIPTION="Find URIs in plain text"
+
+SLOT="0"
+KEYWORDS="*"
+
+RDEPEND="
+	>=dev-perl/URI-1.600.0
+"
+BDEPEND="${RDEPEND}
+	>=dev-perl/Module-Build-0.300.0
+	test? (
+		>=virtual/perl-Test-Simple-0.880.0
+	)
+"

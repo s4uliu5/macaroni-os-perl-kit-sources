@@ -1,0 +1,17 @@
+# Distributed under the terms of the GNU General Public License v2
+
+EAPI=7
+
+DIST_AUTHOR=MIKEWONG
+DIST_VERSION=0.81
+inherit perl-module
+
+DESCRIPTION="Perl module for dumping Perl objects from/to XML"
+SLOT="0"
+KEYWORDS="*"
+
+RDEPEND="
+	>=dev-perl/XML-Parser-2.160.0
+"
+BDEPEND="${RDEPEND}
+"

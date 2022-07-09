@@ -1,0 +1,24 @@
+# Distributed under the terms of the GNU General Public License v2
+
+EAPI=7
+
+DIST_AUTHOR=ILMARI
+DIST_VERSION=0.014
+inherit perl-module
+
+DESCRIPTION="disables multidimensional array emulation"
+SLOT="0"
+KEYWORDS="*"
+
+RDEPEND="
+	>=dev-perl/B-Hooks-OP-Check-0.190.0
+	virtual/perl-XSLoader
+"
+BDEPEND="${RDEPEND}
+	virtual/perl-ExtUtils-MakeMaker
+	dev-perl/ExtUtils-Depends
+	test? (
+		>=virtual/perl-CPAN-Meta-2.112.580
+		>=virtual/perl-Test-Simple-0.880.0
+	)
+"

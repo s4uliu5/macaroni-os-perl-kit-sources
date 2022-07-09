@@ -1,0 +1,20 @@
+# Distributed under the terms of the GNU General Public License v2
+
+EAPI=7
+
+DIST_AUTHOR=MGRABNAR
+DIST_VERSION=1.3
+inherit perl-module
+
+DESCRIPTION="Perl extension for reading from continously updated files"
+SLOT="0"
+KEYWORDS="*"
+
+RDEPEND="
+	>=virtual/perl-Time-HiRes-1.120.0
+"
+BDEPEND="${RDEPEND}
+	virtual/perl-ExtUtils-MakeMaker
+"
+
+mydoc="ToDo"

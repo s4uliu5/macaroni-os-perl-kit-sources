@@ -1,0 +1,12 @@
+# Distributed under the terms of the GNU General Public License v2
+
+EAPI=7
+
+DIST_AUTHOR=PLICEASE
+DIST_VERSION=1.06
+inherit perl-module
+
+DESCRIPTION="Read a file backwards by lines"
+
+SLOT="0"
+KEYWORDS="*"

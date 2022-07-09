@@ -1,0 +1,31 @@
+# Distributed under the terms of the GNU General Public License v2
+
+EAPI=7
+
+DIST_AUTHOR=DAGOLDEN
+DIST_VERSION=1.06
+inherit perl-module
+
+DESCRIPTION="Compare the difference between numbers against a given tolerance"
+
+LICENSE="Apache-2.0"
+SLOT="0"
+KEYWORDS="*"
+
+IUSE="minimal"
+
+RDEPEND="
+	virtual/perl-Carp
+	virtual/perl-Exporter
+	virtual/perl-Test-Simple
+"
+BDEPEND="
+	>=virtual/perl-ExtUtils-MakeMaker-6.170.0
+	test? (
+		!minimal? (
+			>=virtual/perl-CPAN-Meta-2.120.900
+		)
+		virtual/perl-File-Spec
+		>=virtual/perl-Test-Simple-0.960.0
+	)
+"

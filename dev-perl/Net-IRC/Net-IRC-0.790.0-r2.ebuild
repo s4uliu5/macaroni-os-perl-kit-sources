@@ -1,0 +1,24 @@
+# Distributed under the terms of the GNU General Public License v2
+
+EAPI=7
+
+DIST_AUTHOR=APEIRON
+DIST_VERSION=0.79
+inherit perl-module
+
+DESCRIPTION="Perl IRC module"
+
+SLOT="0"
+LICENSE="Artistic"
+KEYWORDS="*"
+
+mydoc="TODO"
+
+src_prepare() {
+	# Remove the stdin and warning input required re deprecated.
+	sed -i \
+		-e '/or die $warning/d' \
+		-e '/my $acceptance/,/$acceptance eq $ok/d' \
+		"${S}"/Makefile.PL || die "sed failed"
+	perl-module_src_prepare
+}

@@ -1,0 +1,24 @@
+# Distributed under the terms of the GNU General Public License v2
+
+EAPI=7
+
+DIST_AUTHOR=OALDERS
+DIST_VERSION=2.22
+inherit perl-module
+
+DESCRIPTION="Populates HTML Forms with data"
+
+SLOT="0"
+KEYWORDS="*"
+
+RDEPEND="
+	dev-perl/HTML-Parser
+	virtual/perl-Carp
+"
+BDEPEND="${RDEPEND}
+	virtual/perl-ExtUtils-MakeMaker
+	test? (
+		dev-perl/CGI
+	)
+"
+# the dep specs are rather incomplete
