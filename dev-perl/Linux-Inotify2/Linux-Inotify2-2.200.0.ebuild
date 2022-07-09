@@ -1,0 +1,17 @@
+# Distributed under the terms of the GNU General Public License v2
+
+EAPI=7
+
+DIST_AUTHOR=MLEHMANN
+DIST_VERSION=2.2
+inherit perl-module
+
+DESCRIPTION="scalable directory/file change notification"
+SLOT="0"
+KEYWORDS="~amd64 ~sparc ~x86"
+
+RDEPEND="
+	dev-perl/common-sense
+"
+BDEPEND="${RDEPEND}
+"
