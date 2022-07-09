@@ -1,0 +1,23 @@
+# Distributed under the terms of the GNU General Public License v2
+
+EAPI=7
+
+DIST_AUTHOR=TOKUHIROM
+DIST_VERSION=0.22
+inherit perl-module
+
+DESCRIPTION="Faster implementation of HTTP::Headers"
+
+SLOT="0"
+KEYWORDS="~alpha amd64 ~ia64 ppc ppc64 sparc x86"
+
+RDEPEND="
+	dev-perl/HTTP-Date
+"
+BDEPEND="${RDEPEND}
+	>=dev-perl/Module-Build-Tiny-0.35.0
+	test? (
+		>=virtual/perl-Test-Simple-0.980.0
+		dev-perl/Test-Requires
+	)
+"
