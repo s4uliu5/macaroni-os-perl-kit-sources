@@ -5,10 +5,11 @@ EAPI=7
 DIST_AUTHOR=FERREIRA
 DIST_VERSION=0.11
 inherit perl-module
+IUSE="test"
 
 DESCRIPTION="Convert byte count to human readable format"
 SLOT="0"
-KEYWORDS="amd64 x86"
+KEYWORDS="*"
 
 RDEPEND="
 	virtual/perl-Carp

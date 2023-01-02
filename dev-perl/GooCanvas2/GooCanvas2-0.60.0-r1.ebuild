@@ -8,7 +8,7 @@ inherit perl-module
 
 DESCRIPTION="Perl binding for GooCanvas2 widget using Glib::Object::Introspection"
 SLOT="0"
-KEYWORDS="amd64 ~arm64 ~riscv x86"
+KEYWORDS="*"
 IUSE="test"
 RESTRICT="!test? ( test )"
 
