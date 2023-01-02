@@ -10,7 +10,7 @@ DESCRIPTION="A HTML development and delivery Perl Module"
 HOMEPAGE="http://www.masonhq.com/ https://metacpan.org/release/HTML-Mason"
 
 SLOT="0"
-KEYWORDS="amd64 ppc x86"
+KEYWORDS="*"
 IUSE="modperl test"
 RESTRICT="!test? ( test )"
 

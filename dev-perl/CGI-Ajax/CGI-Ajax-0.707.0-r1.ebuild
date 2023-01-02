@@ -8,7 +8,7 @@ inherit perl-module
 
 DESCRIPTION="a perl-specific system for writing Asynchronous web applications"
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 IUSE="test"
 RESTRICT="!test? ( test )"
 

@@ -8,7 +8,7 @@ inherit perl-module
 
 DESCRIPTION="a simple sprintf-like dialect"
 SLOT="0"
-KEYWORDS="amd64 ~x86"
+KEYWORDS="*"
 
 RDEPEND="
 	virtual/perl-Carp

@@ -10,6 +10,6 @@ inherit perl-module
 DESCRIPTION="Tied hash with specific methods overriden by callbacks"
 
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 
 BDEPEND="test? ( dev-perl/Test-Pod )"

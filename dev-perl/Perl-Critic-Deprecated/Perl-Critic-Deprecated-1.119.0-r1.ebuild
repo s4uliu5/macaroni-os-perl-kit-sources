@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Perl::Critic policies which have been superseded by others"
 
 SLOT="0"
-KEYWORDS="~amd64 ~ppc ~x86"
+KEYWORDS="*"
 
 RDEPEND="
 	virtual/perl-Carp

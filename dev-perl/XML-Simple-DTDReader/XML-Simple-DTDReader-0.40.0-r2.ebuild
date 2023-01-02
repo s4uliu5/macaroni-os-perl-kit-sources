@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Simple XML file reading based on their DTDs"
 
 SLOT="0"
-KEYWORDS="~amd64 x86"
+KEYWORDS="*"
 
 RDEPEND="
 	>=dev-perl/XML-Parser-2.340.0

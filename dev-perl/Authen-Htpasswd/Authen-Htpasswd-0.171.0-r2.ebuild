@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="interface to read and modify Apache .htpasswd files"
 
 SLOT="0"
-KEYWORDS="amd64 x86"
+KEYWORDS="*"
 
 DEPEND="
 	dev-perl/Class-Accessor

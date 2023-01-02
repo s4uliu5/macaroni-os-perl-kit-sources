@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="simple CPAN package extractor"
 
 SLOT="0"
-KEYWORDS="~amd64"
+KEYWORDS="*"
 
 RDEPEND="
 	>=virtual/perl-Archive-Tar-1.760.0

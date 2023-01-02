@@ -8,7 +8,7 @@ inherit perl-module
 
 DESCRIPTION="Cache compiled XML translations"
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 
 RDEPEND="
 	>=dev-perl/Log-Report-1.260.0

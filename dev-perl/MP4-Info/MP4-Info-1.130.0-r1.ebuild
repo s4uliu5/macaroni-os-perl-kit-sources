@@ -8,7 +8,7 @@ inherit perl-module
 
 DESCRIPTION="Fetch info from MPEG-4 files (.mp4, .m4a, .m4p, .3gp)"
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 
 RDEPEND="
 	virtual/perl-Encode

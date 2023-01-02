@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="PL_check hacks using Perl callbacks"
 
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 IUSE="test"
 RESTRICT="!test? ( test )"
 

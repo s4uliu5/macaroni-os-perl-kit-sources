@@ -11,7 +11,7 @@ DESCRIPTION="Commandline interface to http://dict.leo.org/"
 
 LICENSE="GPL-2"
 SLOT="0"
-KEYWORDS="~amd64 ~arm64 ~riscv ~x86"
+KEYWORDS="*"
 
 RDEPEND="
 	virtual/perl-Carp

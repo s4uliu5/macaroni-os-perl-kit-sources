@@ -7,7 +7,7 @@ inherit perl-module
 
 DESCRIPTION="A simple lightweight event based web (application) server"
 SLOT="0"
-KEYWORDS="~amd64"
+KEYWORDS="*"
 IUSE="test"
 RESTRICT="!test? ( test )"
 

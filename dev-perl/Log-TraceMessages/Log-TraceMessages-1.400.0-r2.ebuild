@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Logging/debugging aid"
 
 SLOT="0"
-KEYWORDS="amd64 arm arm64 ppc ~riscv x86 ~amd64-linux ~x86-linux"
+KEYWORDS="*"
 
 RDEPEND="
 	>=dev-perl/HTML-FromText-1.4.0

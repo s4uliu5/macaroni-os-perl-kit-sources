@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="DateTime related constraints and coercions for Moose"
 
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 
 RDEPEND="
 	>=dev-perl/DateTime-0.430.200

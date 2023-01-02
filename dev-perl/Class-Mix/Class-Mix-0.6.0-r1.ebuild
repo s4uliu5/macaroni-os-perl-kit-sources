@@ -7,7 +7,7 @@ inherit perl-module
 
 DESCRIPTION="dynamic class mixing"
 SLOT="0"
-KEYWORDS="amd64"
+KEYWORDS="*"
 IUSE="test"
 RESTRICT="!test? ( test )"
 

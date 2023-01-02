@@ -9,7 +9,7 @@ inherit perl-module
 
 DESCRIPTION="Deliantra suppport module to read/write archetypes, maps etc"
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 IUSE=""
 
 RDEPEND="

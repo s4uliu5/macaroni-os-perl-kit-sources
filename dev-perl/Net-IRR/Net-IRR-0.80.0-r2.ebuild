@@ -13,7 +13,7 @@ BDEPEND="virtual/perl-ExtUtils-MakeMaker
 	${RDEPEND}"
 
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 
 src_test() {
 	einfo "Tests deactivated; need network connectivity"

@@ -11,7 +11,7 @@ DESCRIPTION="Syntax highlighting using vim"
 HOMEPAGE="https://github.com/rwstauner/Text-VimColor"
 
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 
 RDEPEND="app-editors/vim[-minimal]
 	virtual/perl-Carp

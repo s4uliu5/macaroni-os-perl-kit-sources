@@ -8,7 +8,7 @@ inherit perl-module
 
 DESCRIPTION="Fast, compact, powerful binary deserialization"
 SLOT="0"
-KEYWORDS="amd64 ~ia64 ppc ppc64 sparc x86"
+KEYWORDS="*"
 IUSE="test"
 RESTRICT="!test? ( test )"
 

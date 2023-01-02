@@ -10,7 +10,7 @@ DESCRIPTION="RSS Abstraction Interface"
 
 LICENSE="Artistic"
 SLOT="0"
-KEYWORDS="amd64 x86"
+KEYWORDS="*"
 
 RDEPEND=">=dev-perl/TimeDate-1.16
 	dev-perl/XML-Elemental

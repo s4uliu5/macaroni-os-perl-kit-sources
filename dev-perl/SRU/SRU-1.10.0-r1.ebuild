@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Search and Retrieval by URL"
 
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 
 RDEPEND="
 	>=dev-perl/CQL-Parser-1.120.0

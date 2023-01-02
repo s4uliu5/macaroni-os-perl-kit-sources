@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Open a browser at a given URL"
 
 SLOT="0"
-KEYWORDS="~amd64 ~arm ~ppc ~x86"
+KEYWORDS="*"
 
 RDEPEND=""
 BDEPEND="${RDEPEND}

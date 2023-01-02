@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="OOP interface to the FreeDB database"
 
 SLOT="0"
-KEYWORDS="amd64 x86"
+KEYWORDS="*"
 
 RDEPEND="
 	>=dev-perl/CDDB-File-1.10.0

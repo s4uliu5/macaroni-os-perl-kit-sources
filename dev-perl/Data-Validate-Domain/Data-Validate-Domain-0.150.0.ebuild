@@ -10,7 +10,7 @@ inherit perl-module
 DESCRIPTION="Domain and host name validation"
 
 SLOT="0"
-KEYWORDS="amd64 ~hppa sparc x86"
+KEYWORDS="*"
 
 RDEPEND="
 	virtual/perl-Exporter

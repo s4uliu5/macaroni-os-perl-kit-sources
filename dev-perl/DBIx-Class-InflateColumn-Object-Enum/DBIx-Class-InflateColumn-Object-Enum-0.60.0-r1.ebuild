@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Allows a DBIx::Class user to define a Object::Enum column"
 
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 
 RDEPEND="
 	dev-perl/DBIx-Class

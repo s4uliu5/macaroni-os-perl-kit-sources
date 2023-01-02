@@ -9,6 +9,6 @@ inherit perl-module
 DESCRIPTION="Perl Objects as Hash, Array, Scalar, Code and Glob at the same time"
 
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 
 BDEPEND="virtual/perl-ExtUtils-MakeMaker"

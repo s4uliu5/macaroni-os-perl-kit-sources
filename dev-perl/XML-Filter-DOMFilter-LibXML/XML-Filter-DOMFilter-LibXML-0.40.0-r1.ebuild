@@ -10,7 +10,7 @@ DESCRIPTION="SAX Filter allowing DOM processing of selected subtrees"
 
 LICENSE="Artistic"
 SLOT="0"
-KEYWORDS="amd64 ~hppa ~ia64 sparc x86"
+KEYWORDS="*"
 
 RDEPEND="
 	>=dev-perl/XML-LibXML-1.530.0

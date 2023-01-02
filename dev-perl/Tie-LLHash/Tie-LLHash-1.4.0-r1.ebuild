@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Implements an ordered hash-like object"
 
 SLOT="0"
-KEYWORDS="~amd64 ~x86 ~x86-solaris"
+KEYWORDS="*"
 
 RDEPEND="virtual/perl-Carp"
 BDEPEND="${RDEPEND}

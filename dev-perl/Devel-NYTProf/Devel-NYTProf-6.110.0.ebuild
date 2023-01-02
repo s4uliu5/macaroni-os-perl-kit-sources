@@ -10,7 +10,7 @@ inherit perl-module toolchain-funcs
 DESCRIPTION="Powerful feature-rich perl source code profiler"
 
 SLOT="0"
-KEYWORDS="amd64 ~ppc x86"
+KEYWORDS="*"
 
 RDEPEND="
 	>=dev-perl/File-Which-1.90.0

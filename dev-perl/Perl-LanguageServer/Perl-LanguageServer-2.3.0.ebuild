@@ -8,7 +8,7 @@ inherit perl-module
 DESCRIPTION="Language Server and Debug Protocol Adapter for Perl"
 LICENSE="Artistic-2"
 SLOT="0"
-KEYWORDS="~amd64"
+KEYWORDS="*"
 
 RDEPEND="
 	dev-perl/AnyEvent

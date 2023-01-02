@@ -10,7 +10,7 @@ DESCRIPTION="provides '\$self' in OO code"
 
 LICENSE="MIT"
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 
 RDEPEND="
 	>=dev-perl/B-Hooks-Parser-0.210.0

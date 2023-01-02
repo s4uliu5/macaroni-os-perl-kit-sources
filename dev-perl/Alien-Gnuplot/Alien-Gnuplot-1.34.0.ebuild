@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Find and verify functionality of the gnuplot executable"
 
 SLOT="0"
-KEYWORDS="amd64 ~x86"
+KEYWORDS="*"
 
 RDEPEND="
 	virtual/perl-File-Spec

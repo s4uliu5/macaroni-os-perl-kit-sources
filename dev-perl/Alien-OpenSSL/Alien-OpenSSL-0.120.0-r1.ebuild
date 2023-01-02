@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Alien wrapper for OpenSSL"
 
 SLOT="0"
-KEYWORDS="~amd64"
+KEYWORDS="*"
 
 RDEPEND="
 	>=dev-perl/Alien-Build-0.38.0

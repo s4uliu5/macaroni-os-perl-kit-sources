@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Extract namespaces/version from traditional packages for provides"
 
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 
 RDEPEND="
 	virtual/perl-Carp

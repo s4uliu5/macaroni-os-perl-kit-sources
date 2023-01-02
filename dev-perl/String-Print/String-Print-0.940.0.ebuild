@@ -9,7 +9,7 @@ inherit perl-module
 
 DESCRIPTION="Extensions to printf"
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 
 RDEPEND="
 	>=dev-perl/TimeDate-2.300.0

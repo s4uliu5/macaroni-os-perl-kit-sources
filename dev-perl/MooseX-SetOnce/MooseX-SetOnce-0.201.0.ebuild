@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="write-once, read-many attributes for Moose"
 
 SLOT="0"
-KEYWORDS="amd64 ~x86"
+KEYWORDS="*"
 
 RDEPEND="
 	>=dev-perl/Moose-0.900.0

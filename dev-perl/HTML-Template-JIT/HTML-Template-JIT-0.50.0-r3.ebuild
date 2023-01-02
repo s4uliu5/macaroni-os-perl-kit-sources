@@ -10,7 +10,7 @@ inherit perl-module
 DESCRIPTION="a just-in-time compiler for HTML::Template"
 
 SLOT="0"
-KEYWORDS="amd64 x86"
+KEYWORDS="*"
 IUSE=""
 
 RDEPEND="

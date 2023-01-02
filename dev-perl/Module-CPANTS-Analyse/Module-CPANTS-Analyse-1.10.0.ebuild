@@ -8,7 +8,7 @@ inherit perl-module
 
 DESCRIPTION="Generate Kwalitee ratings for a distribution"
 SLOT="0"
-KEYWORDS="~amd64"
+KEYWORDS="*"
 
 RDEPEND="
 	>=dev-perl/Archive-Any-Lite-0.60.0

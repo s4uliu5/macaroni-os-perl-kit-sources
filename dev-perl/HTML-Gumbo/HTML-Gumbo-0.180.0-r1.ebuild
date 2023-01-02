@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="HTML5 parser based on gumbo C library"
 
 SLOT="0"
-KEYWORDS="~amd64"
+KEYWORDS="*"
 
 RDEPEND="
 	>=dev-perl/Alien-LibGumbo-0.30.0

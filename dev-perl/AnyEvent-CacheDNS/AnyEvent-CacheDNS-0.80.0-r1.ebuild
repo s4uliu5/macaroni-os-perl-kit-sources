@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Simple DNS resolver with caching"
 
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 # License note: says 'perl 5.8.8 or any later' bug #718946
 IUSE="test"
 RESTRICT="!test? ( test )"

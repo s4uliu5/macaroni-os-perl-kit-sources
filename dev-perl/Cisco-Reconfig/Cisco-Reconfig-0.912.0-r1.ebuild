@@ -9,7 +9,7 @@ inherit perl-module
 
 DESCRIPTION="Parse and generate Cisco configuration files"
 SLOT="0"
-KEYWORDS="amd64 x86"
+KEYWORDS="*"
 
 RDEPEND="
 	>=virtual/perl-Scalar-List-Utils-1.70.0

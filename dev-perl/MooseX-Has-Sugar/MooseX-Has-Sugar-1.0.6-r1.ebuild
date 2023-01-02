@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Sugar Syntax for moose 'has' fields"
 
 SLOT="0"
-KEYWORDS="amd64 ~x86"
+KEYWORDS="*"
 
 RDEPEND="
 	virtual/perl-Carp

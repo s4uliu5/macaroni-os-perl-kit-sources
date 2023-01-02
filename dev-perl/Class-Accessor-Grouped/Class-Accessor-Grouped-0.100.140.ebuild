@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Lets you build groups of accessors"
 
 SLOT="0"
-KEYWORDS="amd64 ppc x86 ~ppc-macos ~x86-solaris"
+KEYWORDS="*"
 IUSE="test"
 RESTRICT="!test? ( test )"
 

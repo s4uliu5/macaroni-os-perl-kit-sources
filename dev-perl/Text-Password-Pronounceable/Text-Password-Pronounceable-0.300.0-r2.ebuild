@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Generate pronounceable passwords"
 
 SLOT="0"
-KEYWORDS="amd64 ~x86"
+KEYWORDS="*"
 
 src_prepare() {
 	sed -i -e 's/use inc::Module::Install;/use lib q[.]; use inc::Module::Install;/' Makefile.PL ||

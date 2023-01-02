@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Used to justify strings to various alignment styles"
 LICENSE="ISC"
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 
 RDEPEND="
 	virtual/perl-Exporter

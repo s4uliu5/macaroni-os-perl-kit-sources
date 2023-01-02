@@ -10,7 +10,7 @@ inherit perl-module
 DESCRIPTION="Framework to build simple or complex web-apps"
 
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 
 RDEPEND=">=dev-perl/OOTools-2.210.0
 	>=dev-perl/IO-Util-1.500.0

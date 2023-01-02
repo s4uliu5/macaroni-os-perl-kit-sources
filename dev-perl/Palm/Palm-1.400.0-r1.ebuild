@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Read & write Palm OS databases (both PDB and PRC)"
 
 SLOT="0"
-KEYWORDS="amd64 ppc x86"
+KEYWORDS="*"
 IUSE="examples"
 
 # Palm::Raw -> Palm-PDB

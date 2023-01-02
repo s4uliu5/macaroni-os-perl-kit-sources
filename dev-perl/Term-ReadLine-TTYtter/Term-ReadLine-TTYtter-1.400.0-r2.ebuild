@@ -10,7 +10,7 @@ inherit perl-module
 DESCRIPTION="Quick implementation of readline utilities for ttytter"
 
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 
 PATCHES=( "${FILESDIR}/${PN}-1.4-nointeractive.patch" )
 

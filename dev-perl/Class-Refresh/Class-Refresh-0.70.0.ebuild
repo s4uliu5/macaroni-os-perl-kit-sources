@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Refresh your classes during runtime"
 
 SLOT="0"
-KEYWORDS="~amd64"
+KEYWORDS="*"
 IUSE="test"
 RESTRICT="!test? ( test )"
 

@@ -10,7 +10,7 @@ inherit perl-module
 DESCRIPTION="modular integer arithmetic"
 
 SLOT="0"
-KEYWORDS="~amd64"
+KEYWORDS="*"
 IUSE="minimal"
 LICENSE="Artistic-2"
 

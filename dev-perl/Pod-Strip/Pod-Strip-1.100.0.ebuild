@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Remove POD from Perl code"
 
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 
 RDEPEND="
 "

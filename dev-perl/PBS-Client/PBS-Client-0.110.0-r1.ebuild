@@ -10,7 +10,7 @@ inherit perl-module
 DESCRIPTION="Perl interface to submit jobs to PBS (Portable Batch System)"
 
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 
 RDEPEND="
 	>=virtual/perl-Data-Dumper-2.121.0

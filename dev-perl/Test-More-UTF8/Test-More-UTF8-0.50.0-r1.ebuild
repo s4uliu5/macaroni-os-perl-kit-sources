@@ -10,7 +10,7 @@ inherit perl-module
 DESCRIPTION="Enhancing Test::More for UTF8-based projects"
 
 SLOT="0"
-KEYWORDS="~alpha amd64 ~arm64 ~hppa ppc ~ppc64 ~riscv x86"
+KEYWORDS="*"
 
 RDEPEND="
 	virtual/perl-Test-Simple

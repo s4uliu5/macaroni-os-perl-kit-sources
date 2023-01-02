@@ -8,7 +8,7 @@ inherit perl-module
 
 DESCRIPTION="Client library for the MogileFS distributed file system"
 SLOT="0"
-KEYWORDS="~amd64 ~ppc ~x86"
+KEYWORDS="*"
 
 RDEPEND="
 	>=dev-perl/IO-stringy-2.110

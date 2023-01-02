@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="do use_ok() for all the MANIFESTed modules"
 
 SLOT="0"
-KEYWORDS="amd64 ~arm ~arm64 ppc ~ppc64 ~riscv x86"
+KEYWORDS="*"
 
 RDEPEND="
 	virtual/perl-Exporter

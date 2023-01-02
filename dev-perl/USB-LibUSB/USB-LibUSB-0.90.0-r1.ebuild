@@ -4,7 +4,7 @@ EAPI=7
 
 DIST_VERSION=0.09
 DIST_AUTHOR=AMBA
-KEYWORDS="amd64 ~x86"
+KEYWORDS="*"
 inherit perl-module
 
 DESCRIPTION="Perl interface to the libusb-1.0 API"

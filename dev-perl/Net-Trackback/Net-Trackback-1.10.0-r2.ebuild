@@ -8,7 +8,7 @@ inherit perl-module
 DESCRIPTION="Object-oriented interface for developing Trackback clients and servers"
 
 SLOT="0"
-KEYWORDS="~amd64"
+KEYWORDS="*"
 
 RDEPEND="
 	>=dev-perl/libwww-perl-5.831.0

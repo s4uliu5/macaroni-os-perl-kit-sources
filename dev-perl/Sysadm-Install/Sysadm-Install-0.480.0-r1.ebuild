@@ -10,7 +10,7 @@ inherit perl-module
 DESCRIPTION="Typical installation tasks for system administrators"
 
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 IUSE="hammer"
 
 RDEPEND="

@@ -8,7 +8,7 @@ inherit perl-module
 
 DESCRIPTION="scalable directory/file change notification"
 SLOT="0"
-KEYWORDS="~amd64 ~sparc ~x86"
+KEYWORDS="*"
 
 RDEPEND="
 	dev-perl/common-sense

@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Run shell commands transparently within perl"
 
 SLOT="0"
-KEYWORDS="amd64 x86"
+KEYWORDS="*"
 
 RDEPEND="
 	virtual/perl-File-Spec

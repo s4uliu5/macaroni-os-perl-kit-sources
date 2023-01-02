@@ -10,7 +10,7 @@ SRC_URI="http://ludovic.rousseau.free.fr/softwares/${PN}/${P}.tar.bz2"
 
 LICENSE="GPL-2"
 SLOT="0"
-KEYWORDS="amd64 arm ~hppa ~ia64 ppc ppc64 ~sparc x86"
+KEYWORDS="*"
 
 RESTRICT="test" # actually accesses the pcsc-lite daemon
 

@@ -10,7 +10,7 @@ inherit perl-module
 DESCRIPTION="Color space conversions and named lookups"
 
 SLOT="0"
-KEYWORDS="amd64 ~x86"
+KEYWORDS="*"
 
 RDEPEND="
 	dev-perl/Module-Pluggable

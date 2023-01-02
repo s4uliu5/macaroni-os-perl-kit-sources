@@ -10,7 +10,7 @@ inherit perl-module
 DESCRIPTION="Check the correct line endings in your project"
 
 SLOT="0"
-KEYWORDS="amd64 ppc ppc64 x86"
+KEYWORDS="*"
 
 RDEPEND="
 	virtual/perl-File-Spec

@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Increment module version numbers simply and correctly"
 
 SLOT="0"
-KEYWORDS="amd64 ~x86"
+KEYWORDS="*"
 LICENSE="Apache-2.0"
 
 RDEPEND="

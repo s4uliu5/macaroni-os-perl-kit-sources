@@ -11,7 +11,7 @@ DESCRIPTION="Moose type constraints for strings or string-like objects"
 
 LICENSE="Apache-2.0"
 SLOT="0"
-KEYWORDS="amd64 ~x86"
+KEYWORDS="*"
 
 RDEPEND="
 	dev-perl/MooseX-Types

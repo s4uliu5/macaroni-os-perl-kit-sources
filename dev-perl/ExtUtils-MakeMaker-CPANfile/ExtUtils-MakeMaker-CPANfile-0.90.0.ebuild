@@ -8,7 +8,7 @@ inherit perl-module
 
 DESCRIPTION="cpanfile support for EUMM"
 SLOT="0"
-KEYWORDS="~amd64"
+KEYWORDS="*"
 
 RDEPEND="
 	>=virtual/perl-ExtUtils-MakeMaker-6.170.0

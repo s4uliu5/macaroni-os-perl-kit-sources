@@ -9,7 +9,7 @@ inherit perl-module toolchain-funcs
 DESCRIPTION="Gumbo parser library"
 
 SLOT="0"
-KEYWORDS="~amd64"
+KEYWORDS="*"
 
 # Alien-Build for Alien::Base
 RDEPEND="

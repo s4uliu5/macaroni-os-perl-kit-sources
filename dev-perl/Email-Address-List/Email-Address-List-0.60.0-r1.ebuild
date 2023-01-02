@@ -8,7 +8,7 @@ inherit perl-module
 
 DESCRIPTION="RFC close address list parsing"
 SLOT="0"
-KEYWORDS="amd64"
+KEYWORDS="*"
 IUSE="test"
 RESTRICT="!test? ( test )"
 

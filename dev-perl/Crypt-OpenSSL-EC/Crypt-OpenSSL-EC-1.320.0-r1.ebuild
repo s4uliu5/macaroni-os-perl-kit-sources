@@ -8,7 +8,7 @@ inherit perl-module
 
 DESCRIPTION="Perl extension for OpenSSL EC (Elliptic Curves) library"
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 IUSE="test "
 RESTRICT="!test? ( test )"
 

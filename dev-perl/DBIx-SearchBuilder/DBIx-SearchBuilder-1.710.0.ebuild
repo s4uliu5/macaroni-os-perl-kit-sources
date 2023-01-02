@@ -10,7 +10,7 @@ inherit perl-module
 DESCRIPTION="Encapsulate SQL queries and rows in simple Perl objects"
 
 SLOT="0"
-KEYWORDS="amd64 ~hppa ~ppc x86"
+KEYWORDS="*"
 
 RDEPEND="
 	>=dev-perl/Cache-Simple-TimedExpiry-0.210.0

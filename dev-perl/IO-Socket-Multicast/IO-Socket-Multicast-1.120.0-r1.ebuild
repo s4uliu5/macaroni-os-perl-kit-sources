@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Send and receive multicast messages"
 
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 
 RDEPEND="
 	>=dev-perl/IO-Interface-0.940.0

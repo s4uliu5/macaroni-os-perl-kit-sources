@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Software Release Tool"
 
 SLOT="0"
-KEYWORDS="amd64 ppc x86"
+KEYWORDS="*"
 
 PATCHES=( "${FILESDIR}/${PN}-0.60-version-test.patch" )
 

@@ -10,7 +10,7 @@ DESCRIPTION="A fully-featured shell-like command line environment"
 
 LICENSE="MIT"
 SLOT="0"
-KEYWORDS="amd64 x86"
+KEYWORDS="*"
 
 RDEPEND="
 	dev-perl/Term-ReadLine-Gnu

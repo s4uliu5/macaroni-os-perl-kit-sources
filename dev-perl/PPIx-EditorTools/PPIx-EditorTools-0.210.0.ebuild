@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Utility methods and base class for manipulating Perl via PPI"
 
 SLOT="0"
-KEYWORDS="~amd64 ~riscv ~x86"
+KEYWORDS="*"
 
 RDEPEND="
 	virtual/perl-Carp

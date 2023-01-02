@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Framework for accessing amazon.com via SOAP and XML/HTTP"
 
 SLOT="0"
-KEYWORDS="amd64 x86"
+KEYWORDS="*"
 
 RDEPEND="
 	dev-perl/libwww-perl

@@ -9,4 +9,4 @@ inherit perl-module
 DESCRIPTION="Perl extension for wait3 system call"
 
 SLOT="0"
-KEYWORDS="amd64 ~x86"
+KEYWORDS="*"

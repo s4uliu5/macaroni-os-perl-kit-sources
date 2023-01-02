@@ -10,7 +10,7 @@ inherit perl-module
 DESCRIPTION="A class for european VAT numbers validation"
 LICENSE="GPL-3"
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 
 RDEPEND="
 	>=dev-perl/HTTP-Message-1.0.0

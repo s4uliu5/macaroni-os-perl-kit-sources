@@ -10,7 +10,7 @@ inherit perl-module
 DESCRIPTION="Read and write Passwordsafe v3 files"
 LICENSE="Artistic-2"
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 IUSE="minimal test"
 RESTRICT="!test? ( test )"
 

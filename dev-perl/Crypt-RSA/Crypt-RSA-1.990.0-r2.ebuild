@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="RSA public-key cryptosystem"
 
 SLOT="0"
-KEYWORDS="~alpha amd64 ~hppa x86 ~x86-solaris"
+KEYWORDS="*"
 
 RDEPEND="
 	>=dev-perl/Class-Loader-2.0.0

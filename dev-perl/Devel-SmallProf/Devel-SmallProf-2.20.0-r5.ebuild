@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Per-line Perl profiler"
 
 SLOT="0"
-KEYWORDS="amd64 sparc ~x86"
+KEYWORDS="*"
 
 PATCHES=(
 	"${FILESDIR}/${P}-defined.patch"

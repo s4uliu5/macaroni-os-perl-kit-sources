@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Dispatcher module for command line interface programs"
 
 SLOT="0"
-KEYWORDS="~amd64 ~ia64 ~ppc ~sparc ~x86 ~amd64-linux ~x86-linux ~ppc-macos"
+KEYWORDS="*"
 IUSE="test"
 RESTRICT="!test? ( test )"
 

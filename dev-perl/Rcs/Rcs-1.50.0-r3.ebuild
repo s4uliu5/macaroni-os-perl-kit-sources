@@ -10,7 +10,7 @@ inherit perl-module
 DESCRIPTION="Perl bindings for Revision Control System"
 
 SLOT="0"
-KEYWORDS="~amd64"
+KEYWORDS="*"
 
 RDEPEND="dev-vcs/rcs"
 DEPEND="${RDEPEND}"

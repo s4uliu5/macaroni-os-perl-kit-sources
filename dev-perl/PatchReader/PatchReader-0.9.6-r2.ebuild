@@ -10,7 +10,7 @@ DESCRIPTION="Module for reading diff-compatible patch files"
 
 LICENSE="|| ( Artistic GPL-2 )"
 SLOT="0"
-KEYWORDS="~alpha amd64 ~ia64 ppc ppc64 sparc x86"
+KEYWORDS="*"
 
 RDEPEND="
 	virtual/perl-File-Temp

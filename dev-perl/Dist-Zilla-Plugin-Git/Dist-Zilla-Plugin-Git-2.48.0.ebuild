@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Update your git repository after release"
 
 SLOT="0"
-KEYWORDS="amd64 ~x86"
+KEYWORDS="*"
 
 RDEPEND="
 	dev-perl/DateTime

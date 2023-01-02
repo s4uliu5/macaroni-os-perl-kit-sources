@@ -8,7 +8,7 @@ inherit perl-module
 
 DESCRIPTION="Iterative, recursive file finder"
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 LICENSE="Apache-2.0"
 
 RDEPEND="

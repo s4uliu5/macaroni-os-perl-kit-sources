@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Encode.pm emulation layer"
 
 SLOT="0"
-KEYWORDS="amd64 ~ia64 ~loong ~ppc sparc x86"
+KEYWORDS="*"
 
 RDEPEND="dev-perl/Text-Iconv"
 BDEPEND="${RDEPEND}"

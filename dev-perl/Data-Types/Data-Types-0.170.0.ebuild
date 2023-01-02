@@ -9,7 +9,7 @@ inherit perl-module
 
 DESCRIPTION="Validate and convert data types"
 SLOT="0"
-KEYWORDS="amd64"
+KEYWORDS="*"
 IUSE="test"
 RESTRICT="!test? ( test )"
 

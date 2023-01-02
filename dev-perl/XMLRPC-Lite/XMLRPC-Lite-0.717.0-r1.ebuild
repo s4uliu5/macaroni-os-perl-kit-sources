@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="client and server implementation of XML-RPC protocol"
 
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 
 RDEPEND="
 	dev-perl/SOAP-Lite

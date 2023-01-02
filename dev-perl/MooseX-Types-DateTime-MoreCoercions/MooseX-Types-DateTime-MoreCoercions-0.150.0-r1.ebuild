@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Extensions to MooseX::Types::DateTime"
 
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 
 RDEPEND="
 	>=dev-perl/DateTime-0.430.200

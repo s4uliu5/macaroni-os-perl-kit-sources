@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Direct perl interface to WordNet database"
 
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 
 DEPEND="app-dicts/wordnet"
 RDEPEND="${DEPEND}"

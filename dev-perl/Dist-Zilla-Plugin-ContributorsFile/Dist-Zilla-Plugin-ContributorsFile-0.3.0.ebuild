@@ -8,7 +8,7 @@ inherit perl-module
 
 DESCRIPTION="add a file listing all contributors"
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 IUSE="test"
 RESTRICT="!test? ( test )"
 RDEPEND="

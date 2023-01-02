@@ -8,7 +8,7 @@ inherit perl-module
 
 DESCRIPTION="API for MaxMind's GeoIP2 web services and databases"
 SLOT="0"
-KEYWORDS="~amd64 ~riscv ~x86"
+KEYWORDS="*"
 IUSE="test"
 RESTRICT="!test? ( test )"
 

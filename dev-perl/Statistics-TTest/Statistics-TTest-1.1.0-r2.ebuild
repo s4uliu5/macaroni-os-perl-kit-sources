@@ -10,7 +10,7 @@ inherit perl-module
 DESCRIPTION="module to compute the confidence interval"
 
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 
 RDEPEND="
 	>=dev-perl/Statistics-Distributions-1.20.0

@@ -10,7 +10,7 @@ inherit perl-module
 DESCRIPTION="Take a line from a crontab and find out when events will occur"
 
 SLOT="0"
-KEYWORDS="~amd64"
+KEYWORDS="*"
 
 RDEPEND="
 	virtual/perl-Time-Local

@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="produce tied (and other) separate but combined variables"
 
 SLOT="0"
-KEYWORDS="amd64 ~x86"
+KEYWORDS="*"
 
 RDEPEND="
 	virtual/perl-Carp

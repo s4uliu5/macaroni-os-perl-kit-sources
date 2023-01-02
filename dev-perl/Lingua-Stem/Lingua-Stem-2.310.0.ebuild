@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Stemming of words"
 
 SLOT="0"
-KEYWORDS="amd64 ~ppc x86"
+KEYWORDS="*"
 IUSE=""
 
 RDEPEND="dev-perl/Snowball-Norwegian

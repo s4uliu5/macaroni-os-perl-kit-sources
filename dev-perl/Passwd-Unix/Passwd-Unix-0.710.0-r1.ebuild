@@ -8,7 +8,7 @@ inherit perl-module
 
 DESCRIPTION="access to standard unix passwd files"
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 
 RDEPEND="
 	virtual/perl-Carp

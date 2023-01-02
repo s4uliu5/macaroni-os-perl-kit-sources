@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="(DEPRECATED) Adding keywords to perl, in perl"
 
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 IUSE="test"
 RESTRICT="!test? ( test )"
 

@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Interface to Sender Rewriting Scheme"
 
 SLOT="0"
-KEYWORDS="amd64 x86"
+KEYWORDS="*"
 
 RDEPEND="
 	>=dev-perl/Digest-HMAC-1.10.0-r1

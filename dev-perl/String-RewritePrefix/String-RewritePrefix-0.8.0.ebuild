@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Rewrite strings based on a set of known prefixes"
 
 SLOT="0"
-KEYWORDS="amd64 ~x86"
+KEYWORDS="*"
 
 RDEPEND="
 	virtual/perl-Carp

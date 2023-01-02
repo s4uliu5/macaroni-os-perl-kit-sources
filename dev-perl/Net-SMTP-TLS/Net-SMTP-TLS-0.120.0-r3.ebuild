@@ -8,7 +8,7 @@ inherit perl-module
 
 DESCRIPTION="A SMTP client supporting TLS and AUTH"
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 
 RDEPEND="dev-perl/Net-SSLeay
 	dev-perl/IO-Socket-SSL

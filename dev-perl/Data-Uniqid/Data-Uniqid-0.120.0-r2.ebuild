@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Perl extension for simple generating of unique ids"
 
 SLOT="0"
-KEYWORDS="amd64 ~arm ~arm64 ppc ~riscv x86"
+KEYWORDS="*"
 
 RDEPEND="
 	virtual/perl-Math-BigInt

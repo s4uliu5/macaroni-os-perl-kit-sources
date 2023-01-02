@@ -8,7 +8,7 @@ inherit perl-module
 
 DESCRIPTION="Perl extension for managing Search Engine Sitemaps"
 SLOT="0"
-KEYWORDS="~amd64"
+KEYWORDS="*"
 
 RDEPEND="
 	virtual/perl-Carp

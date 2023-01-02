@@ -8,7 +8,7 @@ inherit perl-module
 DESCRIPTION="Web service API to MusicBrainz database"
 
 SLOT="0"
-KEYWORDS="amd64 ppc ppc64 ~riscv x86"
+KEYWORDS="*"
 PATCHES=( "${FILESDIR}/1.0.2-no-network-testing.patch" )
 
 RDEPEND="

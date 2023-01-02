@@ -11,7 +11,7 @@ DESCRIPTION="The Perl Chart Module"
 # https://bugs.gentoo.org/724570
 LICENSE="|| ( Artistic GPL-1+ ) || ( MIT ( GPL-1 GPL-2 ) )"
 SLOT="0"
-KEYWORDS="~amd64 ~ppc ~ppc64 ~x86"
+KEYWORDS="*"
 IUSE="test"
 RESTRICT="!test? ( test )"
 

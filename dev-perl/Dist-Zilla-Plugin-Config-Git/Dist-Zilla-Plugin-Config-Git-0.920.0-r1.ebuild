@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Plugin configuration containing settings for a Git repo"
 LICENSE="Artistic-2"
 SLOT="0"
-KEYWORDS="amd64 ~x86"
+KEYWORDS="*"
 IUSE="test"
 RESTRICT="!test? ( test )"
 

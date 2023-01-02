@@ -8,7 +8,7 @@ inherit perl-module
 
 DESCRIPTION="SOAP with WSDL support"
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 IUSE="test examples"
 RESTRICT="!test? ( test )"
 

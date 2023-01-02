@@ -10,4 +10,4 @@ DESCRIPTION="pure perl API to create and parse XML"
 
 LICENSE="GPL-3"
 SLOT="0"
-KEYWORDS="amd64 sparc x86"
+KEYWORDS="*"

@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Smart URI fetching/caching"
 
 SLOT="0"
-KEYWORDS="amd64 ~x86"
+KEYWORDS="*"
 
 RDEPEND="
 	virtual/perl-Carp

@@ -11,7 +11,7 @@ DESCRIPTION="Organize Data in Tables"
 
 LICENSE="ISC"
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 
 RDEPEND="
 	virtual/perl-Carp

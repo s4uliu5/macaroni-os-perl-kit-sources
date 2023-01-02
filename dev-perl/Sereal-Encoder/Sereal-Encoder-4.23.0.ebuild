@@ -8,7 +8,7 @@ inherit edo perl-module flag-o-matic
 
 DESCRIPTION="Fast, compact, powerful binary serialization"
 SLOT="0"
-KEYWORDS="~amd64"
+KEYWORDS="*"
 
 # Note: bundled zstd fails compile
 RDEPEND="

@@ -10,7 +10,7 @@ inherit perl-module
 DESCRIPTION="Perl extension to access redis database"
 
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 IUSE="minimal"
 
 RDEPEND="

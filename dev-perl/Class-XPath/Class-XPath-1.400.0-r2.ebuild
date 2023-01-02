@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="adds xpath matching to object trees"
 
 SLOT="0"
-KEYWORDS="amd64 ~ia64 sparc x86"
+KEYWORDS="*"
 IUSE="test"
 RESTRICT="!test? ( test )"
 

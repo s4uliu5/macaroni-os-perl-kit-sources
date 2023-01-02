@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Manipulate netblock lists in CIDR notation"
 
 SLOT="0"
-KEYWORDS="amd64 arm arm64 ~hppa ~mips ppc ~ppc64 ~riscv x86"
+KEYWORDS="*"
 
 RDEPEND="
 	virtual/perl-Carp

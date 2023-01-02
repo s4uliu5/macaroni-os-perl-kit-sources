@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Magical config file parser"
 
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 IUSE="test"
 RESTRICT="!test? ( test )"
 

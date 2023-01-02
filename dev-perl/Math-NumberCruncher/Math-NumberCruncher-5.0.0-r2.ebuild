@@ -8,7 +8,7 @@ inherit perl-module
 
 DESCRIPTION="Collection of useful math-related functions"
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 
 RDEPEND="
 	>=virtual/perl-Math-BigInt-1.470.0

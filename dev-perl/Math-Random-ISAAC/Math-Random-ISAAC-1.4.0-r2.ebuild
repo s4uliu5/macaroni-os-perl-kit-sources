@@ -10,7 +10,7 @@ DESCRIPTION="Perl interface to the ISAAC PRNG algorithm"
 
 LICENSE="|| ( public-domain MIT Artistic Artistic-2 GPL-1 GPL-2 GPL-3 )"
 SLOT="0"
-KEYWORDS="amd64 x86"
+KEYWORDS="*"
 
 PDEPEND="
 	dev-perl/Math-Random-ISAAC-XS

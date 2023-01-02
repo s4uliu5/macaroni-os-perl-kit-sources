@@ -9,7 +9,7 @@ inherit perl-module
 
 DESCRIPTION="Network awareness and extensions for MogileFS::Server"
 SLOT="0"
-KEYWORDS="~amd64 ~ppc ~x86"
+KEYWORDS="*"
 
 RDEPEND="
 	dev-perl/Net-Netmask

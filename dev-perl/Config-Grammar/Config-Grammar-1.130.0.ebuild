@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="A grammar-based, user-friendly config parser"
 
 SLOT="0"
-KEYWORDS="amd64 ~hppa ~sparc x86"
+KEYWORDS="*"
 IUSE="test"
 RESTRICT="!test? ( test )"
 

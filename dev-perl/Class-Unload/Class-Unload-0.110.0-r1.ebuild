@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Unload a class"
 
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 
 RDEPEND="
 	dev-perl/Class-Inspector

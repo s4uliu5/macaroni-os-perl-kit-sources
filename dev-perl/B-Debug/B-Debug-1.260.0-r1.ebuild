@@ -8,7 +8,7 @@ inherit perl-module
 
 DESCRIPTION="Walk Perl syntax tree, printing debug info about ops"
 SLOT="0"
-KEYWORDS="~amd64 ~arm64 ~riscv ~x86"
+KEYWORDS="*"
 IUSE="minimal"
 
 RDEPEND="

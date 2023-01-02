@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="XS speedups for Class::C3"
 
 SLOT="0"
-KEYWORDS="amd64 ~ia64 ppc sparc x86 ~x86-solaris"
+KEYWORDS="*"
 IUSE="test"
 RESTRICT="!test? ( test )"
 

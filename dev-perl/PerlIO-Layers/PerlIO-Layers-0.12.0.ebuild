@@ -10,7 +10,7 @@ inherit perl-module
 DESCRIPTION="Querying your filehandle's capabilities"
 
 SLOT="0"
-KEYWORDS="amd64 arm ppc x86 ~amd64-linux ~x86-linux"
+KEYWORDS="*"
 
 RDEPEND="
 	virtual/perl-Carp

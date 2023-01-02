@@ -10,7 +10,7 @@ inherit perl-module
 DESCRIPTION="Launch and control background processes"
 
 SLOT="0"
-KEYWORDS="amd64 ppc x86"
+KEYWORDS="*"
 
 RDEPEND="virtual/perl-IO"
 BDEPEND="

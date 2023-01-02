@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Human-readable unit-aware calculator"
 
 SLOT="0"
-KEYWORDS="amd64 ~hppa sparc x86"
+KEYWORDS="*"
 
 RDEPEND="virtual/perl-Time-Local"
 BDEPEND="${RDEPEND}"

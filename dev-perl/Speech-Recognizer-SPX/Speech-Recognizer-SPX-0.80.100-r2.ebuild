@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Interface to Sphinx-II speech recognition"
 
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 
 RDEPEND="app-accessibility/sphinx2"
 DEPEND="${RDEPEND}"

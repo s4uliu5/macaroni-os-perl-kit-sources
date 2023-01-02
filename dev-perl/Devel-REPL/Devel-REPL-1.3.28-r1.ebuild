@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="A modern perl interactive shell"
 
 SLOT="0"
-KEYWORDS="~amd64 ~arm ~ppc ~x86"
+KEYWORDS="*"
 
 RDEPEND="
 	dev-perl/File-HomeDir

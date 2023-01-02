@@ -10,7 +10,7 @@ inherit perl-module
 DESCRIPTION="high-level interface to cddb/freedb protocol"
 
 SLOT="0"
-KEYWORDS="amd64 ~ia64 ppc sparc x86"
+KEYWORDS="*"
 
 RDEPEND="
 	>=virtual/perl-Carp-1.260.0

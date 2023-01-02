@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Asynchronous DNS helper for high volume applications"
 
 SLOT="0"
-KEYWORDS="amd64 x86"
+KEYWORDS="*"
 
 RDEPEND="dev-perl/Net-DNS"
 BDEPEND="${RDEPEND}"

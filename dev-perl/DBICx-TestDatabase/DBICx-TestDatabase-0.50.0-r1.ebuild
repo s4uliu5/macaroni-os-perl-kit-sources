@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="create a temporary database from a DBIx::Class::Schema"
 
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 IUSE="test"
 RESTRICT="!test? ( test )"
 

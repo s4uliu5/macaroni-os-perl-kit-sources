@@ -10,7 +10,7 @@ DESCRIPTION="interact with RabbitMQ over AMQP using librabbitmq"
 
 LICENSE="|| ( Artistic GPL-1 GPL-2 GPL-3 )"
 SLOT="0"
-KEYWORDS="~amd64 ~arm64"
+KEYWORDS="*"
 IUSE="test"
 
 RESTRICT="!test? ( test )"

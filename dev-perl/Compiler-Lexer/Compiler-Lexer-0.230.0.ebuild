@@ -8,7 +8,7 @@ inherit perl-module
 
 DESCRIPTION="Lexical Analyzer for Perl5"
 SLOT="0"
-KEYWORDS="~amd64"
+KEYWORDS="*"
 IUSE="test"
 RESTRICT="!test? ( test )"
 

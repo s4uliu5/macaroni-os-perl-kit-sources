@@ -10,7 +10,7 @@ inherit perl-module
 DESCRIPTION="SSH File Transfer Protocol client"
 
 SLOT="0"
-KEYWORDS="amd64 ~hppa ~sparc x86"
+KEYWORDS="*"
 IUSE="examples"
 
 RDEPEND="

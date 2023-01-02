@@ -8,7 +8,7 @@ inherit perl-module
 
 DESCRIPTION="Numbers with error propagation and scientific rounding"
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 
 RDEPEND="
 	>=virtual/perl-Math-BigInt-1.400.0

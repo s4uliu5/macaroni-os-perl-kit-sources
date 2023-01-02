@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Perl module implementing CipherSaber encryption"
 
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 
 RDEPEND="
 	>=virtual/perl-Scalar-List-Utils-1.4.2

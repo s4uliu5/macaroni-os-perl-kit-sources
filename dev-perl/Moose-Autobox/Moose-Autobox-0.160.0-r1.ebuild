@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Autoboxed wrappers for Native Perl datatypes"
 
 SLOT="0"
-KEYWORDS="amd64 ~x86"
+KEYWORDS="*"
 
 RDEPEND="
 	virtual/perl-Carp

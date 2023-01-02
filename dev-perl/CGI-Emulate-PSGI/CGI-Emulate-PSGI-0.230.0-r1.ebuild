@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="PSGI adapter for CGI"
 
 SLOT="0"
-KEYWORDS="~alpha amd64 ~ia64 ppc ppc64 sparc x86"
+KEYWORDS="*"
 
 RDEPEND="
 	>=dev-perl/CGI-3.630.0

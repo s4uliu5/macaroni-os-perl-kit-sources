@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Perl extension for minifying JavaScript code"
 
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 
 RDEPEND="
 	virtual/perl-Exporter

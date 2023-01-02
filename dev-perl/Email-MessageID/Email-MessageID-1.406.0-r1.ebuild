@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Generate world unique message-ids"
 
 SLOT="0"
-KEYWORDS="amd64 ppc ppc64 x86 ~sparc-solaris ~x86-solaris"
+KEYWORDS="*"
 
 RDEPEND=""
 BDEPEND="${RDEPEND}

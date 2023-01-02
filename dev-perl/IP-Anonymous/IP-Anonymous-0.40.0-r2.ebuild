@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Perl port of Crypto-PAn to provide anonymous IP addresses"
 
 SLOT="0"
-KEYWORDS="~amd64 x86"
+KEYWORDS="*"
 
 RDEPEND="
 	>=dev-perl/Crypt-Rijndael-0.40.0

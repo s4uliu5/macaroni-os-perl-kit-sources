@@ -8,7 +8,7 @@ inherit perl-module
 
 DESCRIPTION="reduce file size by stripping whitespace, comments, pod etc"
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 
 RDEPEND="
 	>=virtual/perl-Digest-MD5-2.0.0

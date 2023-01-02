@@ -10,7 +10,7 @@ inherit perl-module
 DESCRIPTION="A client for the Bugzilla web services API"
 
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 IUSE="test"
 RESTRICT="!test? ( test )"
 

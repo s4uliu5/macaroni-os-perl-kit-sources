@@ -8,7 +8,7 @@ inherit perl-module
 
 DESCRIPTION="Extend File::ShareDir to local libraries"
 SLOT="0"
-KEYWORDS="~alpha amd64 ~ia64 ppc sparc x86"
+KEYWORDS="*"
 
 RDEPEND="
 	>=dev-perl/File-ShareDir-1.30.0

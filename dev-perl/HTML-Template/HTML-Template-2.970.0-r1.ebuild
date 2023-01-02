@@ -10,7 +10,7 @@ inherit perl-module
 DESCRIPTION="A Perl module to use HTML Templates"
 
 SLOT="0"
-KEYWORDS="amd64 arm arm64 ~mips ppc ~ppc64 ~riscv x86"
+KEYWORDS="*"
 
 RDEPEND="
 	virtual/perl-Carp

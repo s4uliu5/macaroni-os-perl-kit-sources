@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Simple detection of binary versus text in strings"
 
 SLOT="0"
-KEYWORDS="~amd64"
+KEYWORDS="*"
 
 RDEPEND="
 "

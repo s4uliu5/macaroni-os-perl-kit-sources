@@ -11,7 +11,7 @@ DESCRIPTION="Perl code benchmarking tool"
 
 LICENSE="GPL-2"
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 
 RDEPEND="
 	dev-perl/Statistics-TTest

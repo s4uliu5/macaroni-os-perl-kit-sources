@@ -8,7 +8,7 @@ inherit perl-module
 
 DESCRIPTION="Copy (or move) specific files after building (for SCM inclusion, etc.)"
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 IUSE="test"
 RESTRICT="!test? ( test )"
 RDEPEND="

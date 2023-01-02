@@ -8,7 +8,7 @@ inherit perl-module
 
 DESCRIPTION="Perl extension for checking the open or closed status of a port"
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 
 RDEPEND="
 	virtual/perl-IO

@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Temporary buffer to save bytes"
 
 SLOT="0"
-KEYWORDS="~alpha amd64 ~ia64 ppc ppc64 sparc x86"
+KEYWORDS="*"
 
 RDEPEND="
 	virtual/perl-IO

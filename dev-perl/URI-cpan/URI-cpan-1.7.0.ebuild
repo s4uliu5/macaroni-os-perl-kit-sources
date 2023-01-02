@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="URLs that refer to things on the CPAN"
 
 SLOT="0"
-KEYWORDS="~amd64"
+KEYWORDS="*"
 
 RDEPEND="
 	dev-perl/CPAN-DistnameInfo

@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="RTF::Writer - for generating documents in Rich Text Format"
 
 SLOT="0"
-KEYWORDS="~amd64 x86"
+KEYWORDS="*"
 
 RDEPEND="
 	dev-perl/Image-Size

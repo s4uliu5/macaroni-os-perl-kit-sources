@@ -8,7 +8,7 @@ inherit perl-module
 
 DESCRIPTION="Perl version of Dean Edward's Packer.js"
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 
 RDEPEND="
 	>=dev-perl/Regexp-RegGrp-1.1.1_rc

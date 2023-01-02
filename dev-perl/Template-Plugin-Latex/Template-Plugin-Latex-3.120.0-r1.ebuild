@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="LaTeX support for the Template Toolkit"
 
 SLOT="0"
-KEYWORDS="amd64 ~arm arm64 ppc ppc64 ~riscv x86 ~amd64-linux ~x86-linux"
+KEYWORDS="*"
 IUSE="test"
 RESTRICT="!test? ( test )"
 

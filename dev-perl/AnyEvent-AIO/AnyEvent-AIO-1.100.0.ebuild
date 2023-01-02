@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="truly asynchronous file and directory I/O"
 
 SLOT="0"
-KEYWORDS="~amd64"
+KEYWORDS="*"
 
 RDEPEND="
 	>=dev-perl/AnyEvent-3.400.0

@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Perl DateTime extension for computing rfc2445 recurrences"
 
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 
 RDEPEND="
 	dev-perl/DateTime

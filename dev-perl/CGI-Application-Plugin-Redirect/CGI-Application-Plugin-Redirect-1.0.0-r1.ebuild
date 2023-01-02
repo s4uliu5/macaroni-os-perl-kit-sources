@@ -8,7 +8,7 @@ inherit perl-module
 
 DESCRIPTION="Easy external redirects in CGI::Application"
 SLOT="0"
-KEYWORDS="amd64 ~x86"
+KEYWORDS="*"
 IUSE="test"
 RESTRICT="!test? ( test )"
 RDEPEND="

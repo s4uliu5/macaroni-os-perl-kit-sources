@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Client side code for perl debugger"
 
 SLOT="0"
-KEYWORDS="~amd64 ~riscv ~x86"
+KEYWORDS="*"
 IUSE="test"
 RESTRICT="!test? ( test )"
 

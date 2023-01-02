@@ -8,7 +8,7 @@ inherit perl-module
 
 DESCRIPTION="Compilation based XML Processing"
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 
 RDEPEND="
 	>=virtual/perl-Digest-MD5-2.360.0

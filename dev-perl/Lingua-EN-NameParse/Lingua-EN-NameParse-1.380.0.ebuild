@@ -10,7 +10,7 @@ inherit perl-module
 DESCRIPTION="Routines for manipulating a person's name"
 
 SLOT="0"
-KEYWORDS="amd64 ppc x86"
+KEYWORDS="*"
 
 RDEPEND="
 	>=dev-perl/Parse-RecDescent-1

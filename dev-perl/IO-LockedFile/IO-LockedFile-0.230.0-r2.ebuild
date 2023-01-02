@@ -9,4 +9,4 @@ inherit perl-module
 DESCRIPTION="Supply object methods for locking files"
 
 SLOT="0"
-KEYWORDS="amd64 x86"
+KEYWORDS="*"

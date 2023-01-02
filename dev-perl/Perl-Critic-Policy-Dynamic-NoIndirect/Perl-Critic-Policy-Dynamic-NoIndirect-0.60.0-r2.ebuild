@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Perl::Critic policy against indirect method calls"
 
 SLOT="0"
-KEYWORDS="~amd64 ~ppc ~x86"
+KEYWORDS="*"
 
 RDEPEND="
 	>=dev-perl/indirect-0.250.0

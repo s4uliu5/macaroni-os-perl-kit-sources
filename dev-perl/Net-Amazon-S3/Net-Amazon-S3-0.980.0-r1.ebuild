@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Framework for accessing the Amazon S3 Simple Storage Service"
 
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 
 RDEPEND="
 	virtual/perl-Carp

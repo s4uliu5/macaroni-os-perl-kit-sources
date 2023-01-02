@@ -12,7 +12,7 @@ DESCRIPTION="Class to easily create a mail server"
 # Some files Artistic-2
 LICENSE="LGPL-2.1+ Artistic-2"
 SLOT="0"
-KEYWORDS="amd64 ~ppc ~x86"
+KEYWORDS="*"
 
 RDEPEND="
 	>=dev-perl/IO-Socket-SSL-1.831.0

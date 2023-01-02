@@ -10,7 +10,7 @@ inherit perl-module
 DESCRIPTION="Parse Palm database files"
 
 SLOT="0"
-KEYWORDS="amd64 ppc x86"
+KEYWORDS="*"
 
 # This package is split upstream from "Palm"
 # so collides before 1.14.0

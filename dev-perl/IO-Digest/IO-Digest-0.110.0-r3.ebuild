@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="IO::Digest - Calculate digests while reading or writing"
 
 SLOT="0"
-KEYWORDS="amd64 ~ppc x86 ~amd64-linux ~x86-linux ~ppc-macos ~sparc-solaris"
+KEYWORDS="*"
 IUSE=""
 
 RDEPEND=">=dev-perl/PerlIO-via-dynamic-0.10

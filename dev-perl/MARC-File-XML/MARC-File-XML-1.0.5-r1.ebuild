@@ -8,7 +8,7 @@ inherit perl-module
 DESCRIPTION="Work with MARC data encoded as XML"
 
 SLOT="0"
-KEYWORDS="~amd64 ~ppc ~x86"
+KEYWORDS="*"
 
 RDEPEND="
 	>=dev-perl/MARC-Charset-0.980.0

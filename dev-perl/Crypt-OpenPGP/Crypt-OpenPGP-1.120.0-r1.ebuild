@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Pure-Perl OpenPGP-compatible PGP implementation"
 
 SLOT="0"
-KEYWORDS="amd64 x86"
+KEYWORDS="*"
 
 # Note: Don't depend on Alt::, non Alt:: works for now
 RDEPEND="

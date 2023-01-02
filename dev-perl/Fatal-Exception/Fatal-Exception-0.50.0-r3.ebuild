@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Succeed or throw exception"
 
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 
 RDEPEND="
 	dev-perl/Exception-Died

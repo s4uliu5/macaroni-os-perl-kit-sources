@@ -8,7 +8,7 @@ inherit perl-module
 
 DESCRIPTION="A minimalist HTTP user agent cookie jar"
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 IUSE="test minimal"
 RESTRICT="!test? ( test )"
 

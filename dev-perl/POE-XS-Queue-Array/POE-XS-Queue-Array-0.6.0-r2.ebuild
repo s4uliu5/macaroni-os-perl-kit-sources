@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="An XS implementation of POE::Queue::Array"
 
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 
 RDEPEND="
 	dev-perl/POE

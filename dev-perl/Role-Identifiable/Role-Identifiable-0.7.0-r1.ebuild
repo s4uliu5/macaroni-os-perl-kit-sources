@@ -8,7 +8,7 @@ inherit perl-module
 
 DESCRIPTION="a thing with a list of tags"
 SLOT="0"
-KEYWORDS="amd64 ~x86"
+KEYWORDS="*"
 
 RDEPEND="
 	dev-perl/Moose

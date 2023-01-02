@@ -10,7 +10,7 @@ inherit perl-module
 DESCRIPTION="Use any SSH module"
 
 SLOT="0"
-KEYWORDS="amd64 ~hppa ~sparc x86"
+KEYWORDS="*"
 
 RDEPEND=""
 BDEPEND="${RDEPEND}

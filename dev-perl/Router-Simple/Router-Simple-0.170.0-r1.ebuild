@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Simple HTTP router"
 
 SLOT="0"
-KEYWORDS="~alpha amd64 ~ia64 ppc ppc64 sparc x86"
+KEYWORDS="*"
 
 RDEPEND="
 	dev-perl/Class-Accessor-Lite

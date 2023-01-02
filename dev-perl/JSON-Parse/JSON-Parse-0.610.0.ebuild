@@ -9,7 +9,7 @@ inherit perl-module
 
 DESCRIPTION="Read JSON into a Perl Variable"
 SLOT="0"
-KEYWORDS="~alpha amd64 ~arm64 ppc ~ppc64 ~riscv x86"
+KEYWORDS="*"
 
 RDEPEND="
 	virtual/perl-Carp

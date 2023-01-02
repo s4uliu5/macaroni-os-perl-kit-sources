@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Perl extension to create simple calendars"
 
 SLOT="0"
-KEYWORDS="amd64 ~hppa ~ppc x86"
+KEYWORDS="*"
 IUSE="minimal test"
 RESTRICT="!test? ( test )"
 

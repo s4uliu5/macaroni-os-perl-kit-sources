@@ -9,6 +9,6 @@ inherit perl-module
 DESCRIPTION="A module to highlight words or patterns in HTML documents"
 
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 
 PATCHES=( "${FILESDIR}"/fix-pod.patch )

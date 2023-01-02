@@ -8,7 +8,7 @@ inherit perl-module
 
 DESCRIPTION="Write command line apps with less suffering"
 SLOT="0"
-KEYWORDS="amd64 ~x86"
+KEYWORDS="*"
 IUSE="minimal"
 
 RDEPEND="

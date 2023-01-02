@@ -10,7 +10,7 @@ DESCRIPTION="Pragma to implement lvalue accessors with options"
 SRC_URI+=" https://dev.gentoo.org/~tove/distfiles/${CATEGORY}/${PN}/${PN}-2.300.0-patch.tar.bz2"
 
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 
 BDEPEND="
 	dev-perl/Module-Build

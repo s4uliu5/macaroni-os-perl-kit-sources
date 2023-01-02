@@ -11,7 +11,7 @@ inherit perl-module
 DESCRIPTION="Perl extension for creating ARP packets"
 
 SLOT="0"
-KEYWORDS="~amd64"
+KEYWORDS="*"
 IUSE=""
 
 RDEPEND="dev-perl/Net-Pcap"

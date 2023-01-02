@@ -10,7 +10,7 @@ inherit perl-module
 DESCRIPTION="A simple tree object"
 
 SLOT="0"
-KEYWORDS="amd64 ~ppc x86"
+KEYWORDS="*"
 IUSE="minimal"
 
 RDEPEND="

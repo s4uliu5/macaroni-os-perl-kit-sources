@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Perl extension for looking up the whois information for ip addresses"
 
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 
 PERL_RM_FILES=(
 	"test.pl" # gets installed otherwise :(

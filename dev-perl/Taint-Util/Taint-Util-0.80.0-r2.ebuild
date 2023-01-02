@@ -8,7 +8,7 @@ inherit perl-module
 
 DESCRIPTION="Test for and flip the taint flag without regex matches or eval"
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 
 RDEPEND="
 	virtual/perl-XSLoader

@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Server for the MogileFS distributed file system"
 
 SLOT="0"
-KEYWORDS="~amd64 ~ppc ~x86"
+KEYWORDS="*"
 IUSE=""
 
 RDEPEND="virtual/perl-IO-Compress

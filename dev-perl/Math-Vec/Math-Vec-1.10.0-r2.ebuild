@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Vectors for perl"
 
 SLOT="0"
-KEYWORDS="amd64 x86"
+KEYWORDS="*"
 
 RDEPEND=""
 BDEPEND="${RDEPEND}

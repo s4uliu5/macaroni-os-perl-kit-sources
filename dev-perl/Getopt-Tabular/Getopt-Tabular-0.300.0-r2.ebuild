@@ -10,4 +10,4 @@ inherit perl-module
 DESCRIPTION="Table-driven argument parsing with help text"
 
 SLOT="0"
-KEYWORDS="~amd64 ~arm ~x86"
+KEYWORDS="*"

@@ -10,7 +10,7 @@ inherit perl-module
 DESCRIPTION="A handy collection of small PPI-based utilities"
 
 SLOT="0"
-KEYWORDS="~amd64"
+KEYWORDS="*"
 
 RDEPEND="
 	>=dev-perl/File-Find-Rule-0.32

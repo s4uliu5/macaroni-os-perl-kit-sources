@@ -8,7 +8,7 @@ inherit perl-module
 
 DESCRIPTION="CGI::Builder and Apache2/mod_perl2 integration"
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 
 RDEPEND="
 	>=dev-perl/OOTools-2.210.0

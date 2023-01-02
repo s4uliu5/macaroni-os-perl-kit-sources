@@ -8,7 +8,7 @@ inherit perl-module
 
 DESCRIPTION='Manage connections, with keep-alive'
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 
 RDEPEND="
 	>=dev-perl/Net-IP-Minimal-0.20.0

@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="the Eksblowfish block cipher"
 
 SLOT="0"
-KEYWORDS="amd64"
+KEYWORDS="*"
 IUSE="test"
 RESTRICT="!test? ( test )"
 RDEPEND="

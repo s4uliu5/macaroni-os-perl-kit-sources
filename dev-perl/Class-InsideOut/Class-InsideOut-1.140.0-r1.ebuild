@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="A safe, simple inside-out object construction kit"
 LICENSE="Apache-2.0"
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 
 RDEPEND="
 	virtual/perl-Carp

@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="A Stringprep Profile for User Names and Passwords (RFC 4013)"
 
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 
 RDEPEND="
 	>=dev-perl/Unicode-Stringprep-1

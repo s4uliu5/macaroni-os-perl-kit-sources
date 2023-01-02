@@ -8,7 +8,7 @@ inherit perl-module
 
 DESCRIPTION="Provide routine to transform a HTML page in a MIME-Lite mail"
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 
 RDEPEND="
 	dev-perl/HTML-Parser

@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Base32 encoder / decoder"
 
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 
 RDEPEND="
 	virtual/perl-Exporter

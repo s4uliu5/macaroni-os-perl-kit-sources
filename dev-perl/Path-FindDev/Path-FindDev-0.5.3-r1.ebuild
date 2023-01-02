@@ -8,7 +8,7 @@ inherit perl-module
 
 DESCRIPTION="Find a development path somewhere in an upper hierarchy"
 SLOT="0"
-KEYWORDS="~alpha ~amd64 ~ppc ~ppc64 ~sparc ~x86"
+KEYWORDS="*"
 IUSE="minimal"
 
 RDEPEND="

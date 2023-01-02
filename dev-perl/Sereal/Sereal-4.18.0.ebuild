@@ -8,7 +8,7 @@ inherit perl-module
 
 DESCRIPTION="Fast, compact, powerful binary (de-)serialization"
 SLOT="0"
-KEYWORDS="amd64 ~ia64 ppc ppc64 sparc x86"
+KEYWORDS="*"
 
 RDEPEND="
 	>=dev-perl/Sereal-Encoder-4.18.0

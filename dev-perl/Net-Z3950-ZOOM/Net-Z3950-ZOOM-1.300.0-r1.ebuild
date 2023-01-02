@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Perl extension for invoking the ZOOM-C API"
 
 SLOT="0"
-KEYWORDS="~amd64 ~ppc ~x86"
+KEYWORDS="*"
 IUSE=""
 
 RDEPEND="

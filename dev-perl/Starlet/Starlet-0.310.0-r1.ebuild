@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="A simple, high-performance PSGI/Plack HTTP server"
 
 SLOT="0"
-KEYWORDS="amd64 ~x86"
+KEYWORDS="*"
 
 RDEPEND="
 	>=dev-perl/Parallel-Prefork-0.170.0

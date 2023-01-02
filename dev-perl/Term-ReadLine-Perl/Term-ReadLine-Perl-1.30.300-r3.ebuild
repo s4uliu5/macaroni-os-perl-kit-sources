@@ -11,7 +11,7 @@ inherit perl-module
 DESCRIPTION="Quick implementation of readline utilities"
 
 SLOT="0"
-KEYWORDS="~alpha amd64 arm ~hppa ~ia64 ~mips ppc ppc64 ~riscv ~s390 sparc x86 ~amd64-linux ~x86-linux ~ppc-macos"
+KEYWORDS="*"
 
 PATCHES=(
 	"${FILESDIR}/${PN}-1.0303-nointeractive.patch"

@@ -7,7 +7,7 @@ inherit perl-module
 
 DESCRIPTION="Non-blocking, parallel DNS client"
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 
 RDEPEND="
 	>=dev-perl/Net-DNS-0.650.0

@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Share Perl variables between processes"
 
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 
 RDEPEND="
 	>=virtual/perl-Storable-0.607.0

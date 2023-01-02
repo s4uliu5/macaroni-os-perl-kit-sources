@@ -8,7 +8,7 @@ inherit perl-module
 
 DESCRIPTION="Write tests in a declarative specification style"
 SLOT="0"
-KEYWORDS="amd64 x86"
+KEYWORDS="*"
 
 RDEPEND="
 	virtual/perl-Carp

@@ -8,7 +8,7 @@ inherit perl-module
 
 DESCRIPTION="Automatically convert POD to a README in any format for Dist::Zilla"
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 IUSE="test"
 RESTRICT="!test? ( test )"
 

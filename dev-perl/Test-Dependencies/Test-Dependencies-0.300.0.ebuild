@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Ensure that your dependency listing is complete"
 
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 
 RDEPEND="
 	virtual/perl-CPAN-Meta

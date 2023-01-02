@@ -10,7 +10,7 @@ inherit perl-module
 DESCRIPTION="Easily translate Moose code to Moo"
 
 SLOT="0"
-KEYWORDS="amd64 ~hppa ppc x86"
+KEYWORDS="*"
 
 RDEPEND="
 	>=dev-perl/Moo-2.0.0

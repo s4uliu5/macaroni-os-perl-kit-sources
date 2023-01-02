@@ -4,7 +4,7 @@ EAPI=7
 
 DIST_VERSION=0.03
 DIST_AUTHOR=AMBA
-KEYWORDS="amd64 ~x86"
+KEYWORDS="*"
 inherit perl-module
 
 DESCRIPTION="Perl interface to the VXI-11 Test&Measurement backend"

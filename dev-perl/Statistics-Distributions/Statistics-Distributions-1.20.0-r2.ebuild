@@ -10,4 +10,4 @@ inherit perl-module
 DESCRIPTION="Perl module for calculating critical values"
 
 SLOT="0"
-KEYWORDS="~amd64 ~arm ~x86"
+KEYWORDS="*"

@@ -9,7 +9,7 @@ inherit perl-module
 
 DESCRIPTION="Extend your attribute interfaces for Mouse"
 SLOT="0"
-KEYWORDS="amd64 ~arm ~arm64 ~ppc64 ~riscv x86"
+KEYWORDS="*"
 
 RDEPEND="
 	>=dev-perl/Mouse-0.820.0

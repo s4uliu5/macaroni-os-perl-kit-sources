@@ -9,7 +9,7 @@ inherit perl-module
 
 DESCRIPTION="A perl XML down translate module"
 SLOT="0"
-KEYWORDS="~alpha amd64 ~hppa ppc x86"
+KEYWORDS="*"
 
 RDEPEND="
 	dev-perl/HTTP-Simple

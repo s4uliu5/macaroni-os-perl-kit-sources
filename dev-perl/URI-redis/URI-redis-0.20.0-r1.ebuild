@@ -8,7 +8,7 @@ inherit perl-module
 
 DESCRIPTION="URI for Redis connection info"
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 
 RDEPEND="
 	dev-perl/URI

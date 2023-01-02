@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="convert MARC-8 encoded strings to UTF-8"
 
 SLOT="0"
-KEYWORDS="~amd64 ~ppc ~x86"
+KEYWORDS="*"
 
 RDEPEND="
 	dev-lang/perl[gdbm]

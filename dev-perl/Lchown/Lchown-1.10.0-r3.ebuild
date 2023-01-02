@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Use the lchown(2) system call from Perl"
 
 SLOT="0"
-KEYWORDS="~alpha amd64 ppc ppc64 sparc x86"
+KEYWORDS="*"
 
 BDEPEND="${RDEPEND}
 	dev-perl/Module-Build

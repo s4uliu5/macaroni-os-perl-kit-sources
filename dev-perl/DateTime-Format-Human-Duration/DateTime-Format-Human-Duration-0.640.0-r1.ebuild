@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Get a locale specific string describing the span of a given duration"
 
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 
 RDEPEND=""
 BDEPEND="dev-perl/Module-Build

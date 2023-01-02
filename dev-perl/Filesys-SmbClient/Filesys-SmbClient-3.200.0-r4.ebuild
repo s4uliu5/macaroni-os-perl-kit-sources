@@ -9,7 +9,7 @@ inherit perl-module autotools toolchain-funcs
 DESCRIPTION="Provide Perl API for libsmbclient.so"
 
 SLOT="0"
-KEYWORDS="~amd64"
+KEYWORDS="*"
 IUSE="test"
 RESTRICT="!test? ( test )"
 

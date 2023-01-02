@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Merges arbitrarily deep hashes into a single hash"
 
 SLOT="0"
-KEYWORDS="amd64 ~hppa ppc x86"
+KEYWORDS="*"
 IUSE="test"
 RESTRICT="!test? ( test )"
 

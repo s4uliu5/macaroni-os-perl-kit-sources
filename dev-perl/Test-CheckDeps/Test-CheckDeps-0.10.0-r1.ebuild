@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION='Check for presence of dependencies'
 
 SLOT="0"
-KEYWORDS="amd64 ~arm ~hppa ppc ~riscv x86"
+KEYWORDS="*"
 
 RDEPEND="
 	>=virtual/perl-CPAN-Meta-2.120.920

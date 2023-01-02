@@ -8,7 +8,7 @@ inherit perl-module
 
 DESCRIPTION="OpenSSL ECDSA (Elliptic Curve Digital Signature Algorithm) Perl extension"
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 
 RDEPEND="
 	>=dev-perl/Crypt-OpenSSL-EC-0.50.0

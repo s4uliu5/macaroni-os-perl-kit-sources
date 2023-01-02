@@ -10,7 +10,7 @@ inherit perl-module
 DESCRIPTION="Perl/Tk user interface for ispell"
 
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 
 RDEPEND="
 	app-text/aspell

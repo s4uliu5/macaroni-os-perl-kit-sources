@@ -8,7 +8,7 @@ inherit perl-module
 
 DESCRIPTION="the Cache interface"
 SLOT="0"
-KEYWORDS="amd64 x86"
+KEYWORDS="*"
 
 RDEPEND="
 	>=virtual/perl-DB_File-1.720.0

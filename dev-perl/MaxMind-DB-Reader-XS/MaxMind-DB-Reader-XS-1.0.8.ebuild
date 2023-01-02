@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Fast XS implementation of MaxMind DB reader"
 LICENSE="Artistic-2"
 SLOT="0"
-KEYWORDS="~amd64"
+KEYWORDS="*"
 IUSE="test"
 RESTRICT="!test? ( test )"
 RDEPEND="

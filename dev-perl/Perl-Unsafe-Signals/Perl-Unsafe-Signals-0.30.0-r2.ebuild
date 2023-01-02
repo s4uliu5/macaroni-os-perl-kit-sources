@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Allow unsafe handling of signals in selected blocks"
 
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 
 RDEPEND=""
 BDEPEND="${RDEPEND}

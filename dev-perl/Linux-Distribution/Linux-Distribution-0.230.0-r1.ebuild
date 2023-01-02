@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Perl extension to detect on which Linux distribution we are running"
 
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 
 RDEPEND=""
 BDEPEND="${RDEPEND}

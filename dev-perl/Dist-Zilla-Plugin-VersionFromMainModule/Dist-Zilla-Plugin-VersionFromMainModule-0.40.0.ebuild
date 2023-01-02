@@ -8,7 +8,7 @@ inherit perl-module
 
 DESCRIPTION="Set the distribution version from your main module's $VERSION"
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 IUSE="test"
 RESTRICT="!test? ( test )"
 RDEPEND="

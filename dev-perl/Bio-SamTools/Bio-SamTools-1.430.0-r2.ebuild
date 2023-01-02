@@ -9,7 +9,7 @@ inherit perl-module toolchain-funcs
 DESCRIPTION="Read SAM/BAM database files"
 
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 
 RDEPEND="
 	>=sci-biology/bioperl-1.6.9

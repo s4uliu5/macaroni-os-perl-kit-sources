@@ -8,7 +8,7 @@ inherit perl-module
 
 DESCRIPTION="Identify a distribution as eligible for static installation"
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 IUSE="test"
 RESTRICT="!test? ( test )"
 RDEPEND="

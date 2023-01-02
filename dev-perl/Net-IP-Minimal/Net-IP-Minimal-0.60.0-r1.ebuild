@@ -8,7 +8,7 @@ inherit perl-module
 
 DESCRIPTION='Minimal functions from Net::IP'
 SLOT="0"
-KEYWORDS="amd64 x86"
+KEYWORDS="*"
 
 RDEPEND=""
 DEPEND="${RDEPEND}

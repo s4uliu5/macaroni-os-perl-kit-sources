@@ -9,6 +9,6 @@ inherit perl-module
 DESCRIPTION="A selection of general-utility IO function"
 
 SLOT="0"
-KEYWORDS="amd64 x86"
+KEYWORDS="*"
 
 PERL_RM_FILES=( t/test_pod.t t/test_pod_coverage.t )

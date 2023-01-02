@@ -8,7 +8,7 @@ inherit perl-module
 
 DESCRIPTION="Powerful and flexible message logging mechanism"
 SLOT="0"
-KEYWORDS="amd64 ~x86"
+KEYWORDS="*"
 
 RDEPEND="
 	virtual/perl-File-Spec

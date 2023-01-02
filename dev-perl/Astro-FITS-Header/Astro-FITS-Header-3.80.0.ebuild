@@ -10,7 +10,7 @@ DESCRIPTION="Interface to FITS headers"
 
 LICENSE="GPL-3+"
 SLOT="0"
-KEYWORDS="amd64 arm ~hppa ~mips ppc x86 ~amd64-linux ~x86-linux"
+KEYWORDS="*"
 IUSE="test"
 RESTRICT="!test? ( test )"
 

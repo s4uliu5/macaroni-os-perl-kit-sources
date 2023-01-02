@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="A minimalistic variant of Class::Accessor"
 
 SLOT="0"
-KEYWORDS="~alpha amd64 ~ia64 ppc ppc64 sparc x86"
+KEYWORDS="*"
 
 BDEPEND="
 	>=virtual/perl-ExtUtils-MakeMaker-6.360.0

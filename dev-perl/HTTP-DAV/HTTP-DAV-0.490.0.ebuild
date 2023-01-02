@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="A WebDAV client library for Perl5"
 
 SLOT="0"
-KEYWORDS="amd64 ~ppc x86"
+KEYWORDS="*"
 
 RDEPEND="
 	virtual/perl-File-Temp

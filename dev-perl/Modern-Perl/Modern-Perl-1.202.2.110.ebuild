@@ -8,7 +8,7 @@ inherit perl-module
 
 DESCRIPTION="enable all of the features of Modern Perl with one import"
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 
 RDEPEND="
 	virtual/perl-IO

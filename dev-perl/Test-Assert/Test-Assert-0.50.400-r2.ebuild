@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Assertion methods for those who like JUnit"
 
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 
 RDEPEND="
 	>=dev-perl/constant-boolean-0.20.0

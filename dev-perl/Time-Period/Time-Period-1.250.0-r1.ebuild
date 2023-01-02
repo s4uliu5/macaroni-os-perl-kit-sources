@@ -9,5 +9,5 @@ inherit perl-module
 DESCRIPTION="Time period Perl module"
 
 SLOT="0"
-KEYWORDS="amd64 ppc x86"
+KEYWORDS="*"
 IUSE=""

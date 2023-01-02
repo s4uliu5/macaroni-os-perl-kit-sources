@@ -8,7 +8,7 @@ inherit perl-module
 
 DESCRIPTION="1st and 2nd order differentiation of data"
 SLOT="0"
-KEYWORDS="amd64 x86"
+KEYWORDS="*"
 
 RDEPEND=""
 BDEPEND="dev-perl/Module-Build

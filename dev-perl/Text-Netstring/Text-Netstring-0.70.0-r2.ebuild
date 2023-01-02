@@ -9,4 +9,4 @@ inherit perl-module
 DESCRIPTION="Create and manipulate netstrings"
 
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"

@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Library for consumers of OpenID identities"
 
 SLOT="0"
-KEYWORDS="amd64 ~x86"
+KEYWORDS="*"
 
 RDEPEND="
 	virtual/perl-Digest-SHA

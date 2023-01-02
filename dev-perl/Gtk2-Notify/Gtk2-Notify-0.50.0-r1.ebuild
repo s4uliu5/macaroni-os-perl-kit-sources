@@ -10,7 +10,7 @@ DESCRIPTION="A perl interface to the notification library"
 
 LICENSE="LGPL-2"
 SLOT="0"
-KEYWORDS="amd64 x86"
+KEYWORDS="*"
 
 RDEPEND="
 	dev-perl/glib-perl

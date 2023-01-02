@@ -8,7 +8,7 @@ inherit perl-module
 
 DESCRIPTION="Friendlier flags for B"
 SLOT="0"
-KEYWORDS="~amd64 ~arm64 ~riscv ~x86"
+KEYWORDS="*"
 IUSE="test"
 RESTRICT="!test? ( test )"
 

@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Easy subclassing of non-Moose classes"
 
 SLOT="0"
-KEYWORDS="~amd64"
+KEYWORDS="*"
 
 RDEPEND="
 	dev-perl/List-MoreUtils

@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="GD plugin(s) for the Template Toolkit"
 
 SLOT="0"
-KEYWORDS="~amd64 ~arm ~arm64 ~ppc ~ppc64 ~riscv ~x86"
+KEYWORDS="*"
 
 RDEPEND="
 	dev-perl/GD

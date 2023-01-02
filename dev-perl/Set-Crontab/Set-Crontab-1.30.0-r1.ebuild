@@ -10,4 +10,4 @@ inherit perl-module
 DESCRIPTION="Expand crontab(5)-style integer lists"
 
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"

@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Simple procedural interface to HTTP::Tiny"
 
 SLOT="0"
-KEYWORDS="~alpha amd64 ~hppa ppc x86"
+KEYWORDS="*"
 
 RDEPEND="
 	virtual/perl-Carp

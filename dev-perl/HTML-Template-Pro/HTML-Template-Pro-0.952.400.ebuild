@@ -8,7 +8,7 @@ inherit perl-module
 
 DESCRIPTION='Perl/XS module to use HTML Templates from CGI scripts'
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 IUSE="test"
 RESTRICT="!test? ( test )"
 

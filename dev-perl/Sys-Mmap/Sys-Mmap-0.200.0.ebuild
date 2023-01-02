@@ -10,7 +10,7 @@ inherit perl-module
 DESCRIPTION="Uses mmap to map in a file as a Perl variable"
 
 SLOT="0"
-KEYWORDS="~amd64 ~ppc ~x86"
+KEYWORDS="*"
 
 RDEPEND="
 	virtual/perl-XSLoader

@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="DateTime::Set extension for create basic recurrence sets"
 
 SLOT="0"
-KEYWORDS="amd64 x86"
+KEYWORDS="*"
 
 RDEPEND="
 	>=dev-perl/DateTime-0.270.0

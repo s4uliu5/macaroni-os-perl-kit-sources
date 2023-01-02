@@ -8,7 +8,7 @@ inherit perl-module virtualx
 
 DESCRIPTION="Perl glue to libxosd (X OnScreen Display)"
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 
 DEPEND="x11-libs/xosd"
 RDEPEND="${DEPEND}"

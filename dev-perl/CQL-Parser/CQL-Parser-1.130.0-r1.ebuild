@@ -10,7 +10,7 @@ DESCRIPTION="compiles CQL strings into parse trees of Node subtypes"
 # Bug: https://bugs.gentoo.org/721472
 LICENSE="Artistic"
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 IUSE="test"
 RESTRICT="!test? ( test )"
 

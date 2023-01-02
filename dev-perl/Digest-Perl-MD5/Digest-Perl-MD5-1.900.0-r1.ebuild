@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Pure perl implementation of MD5"
 LICENSE="|| ( Artistic GPL-1+ ) RSA"
 SLOT="0"
-KEYWORDS="~alpha amd64 arm arm64 hppa ~ia64 ~mips ppc ppc64 ~riscv ~s390 sparc x86 ~amd64-linux ~x86-linux ~ppc-macos ~x64-macos ~x64-solaris ~x86-solaris"
+KEYWORDS="*"
 
 RDEPEND="
 	virtual/perl-Exporter

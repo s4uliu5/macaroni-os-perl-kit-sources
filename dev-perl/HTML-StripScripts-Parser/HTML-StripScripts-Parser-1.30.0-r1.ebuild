@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="XSS filter using HTML::Parser"
 
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 
 RDEPEND="
 	>=dev-perl/HTML-Parser-3.560.0

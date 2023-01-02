@@ -10,7 +10,7 @@ inherit perl-module
 DESCRIPTION="Collect linux system statistics"
 
 SLOT="0"
-KEYWORDS="amd64 x86"
+KEYWORDS="*"
 
 RDEPEND="
 	dev-perl/YAML-Syck

@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Inheritable, overridable class and instance data accessor creation"
 
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 
 RDEPEND="
 	virtual/perl-Carp

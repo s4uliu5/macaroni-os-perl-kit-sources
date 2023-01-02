@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="distribution builder; installer not included!"
 
 SLOT="0"
-KEYWORDS="amd64 ~x86"
+KEYWORDS="*"
 IUSE="minimal test"
 RESTRICT="!test? ( test )"
 

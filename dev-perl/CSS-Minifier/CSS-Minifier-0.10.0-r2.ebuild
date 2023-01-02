@@ -9,4 +9,4 @@ inherit perl-module
 DESCRIPTION="Perl extension for minifying CSS"
 # License note: perl <x> or later https://bugs.gentoo.org/718946
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"

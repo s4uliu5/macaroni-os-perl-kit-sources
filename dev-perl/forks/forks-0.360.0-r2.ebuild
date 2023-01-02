@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Emulate threads with fork"
 
 SLOT="0"
-KEYWORDS="~amd64 ~ppc64 ~x86"
+KEYWORDS="*"
 IUSE="test"
 RESTRICT="!test? ( test )"
 

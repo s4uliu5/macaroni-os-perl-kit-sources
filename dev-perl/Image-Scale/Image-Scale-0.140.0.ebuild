@@ -10,7 +10,7 @@ DESCRIPTION="Fast, high-quality fixed-point image resizing"
 
 LICENSE="GPL-2+"
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 IUSE="+gif jpeg +png test"
 RESTRICT="!test? ( test )"
 

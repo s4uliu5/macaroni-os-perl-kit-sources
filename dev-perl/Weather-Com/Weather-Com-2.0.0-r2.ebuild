@@ -9,7 +9,7 @@ inherit perl-module
 
 DESCRIPTION='fetching weather information from weather.com'
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 
 RDEPEND="
 	virtual/perl-Data-Dumper

@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Parse string that represents time duration"
 
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 
 RDEPEND="
 	virtual/perl-Carp

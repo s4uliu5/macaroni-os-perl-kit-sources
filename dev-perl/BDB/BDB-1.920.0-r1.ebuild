@@ -9,7 +9,7 @@ inherit perl-module
 
 DESCRIPTION="Asynchronous Berkeley DB access"
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 
 RDEPEND="
 	dev-perl/common-sense

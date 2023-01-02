@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="extension for reading WMA/ASF metadata"
 
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 
 PERL_RM_FILES=(
 	"t/pod.t"

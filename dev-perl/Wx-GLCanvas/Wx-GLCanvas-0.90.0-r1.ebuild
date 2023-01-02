@@ -9,7 +9,7 @@ inherit perl-module virtualx
 DESCRIPTION="interface to wxWidgets' OpenGL canvas"
 
 SLOT="0"
-KEYWORDS="~amd64 x86"
+KEYWORDS="*"
 
 RDEPEND="
 	dev-perl/OpenGL

@@ -9,4 +9,4 @@ inherit perl-module
 DESCRIPTION="Report versions of all modules in memory"
 
 SLOT="0"
-KEYWORDS="amd64 ~ppc x86"
+KEYWORDS="*"

@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Utilities for interactive I/O"
 
 SLOT="0"
-KEYWORDS="amd64 ppc ~riscv x86"
+KEYWORDS="*"
 
 RDEPEND="
 	>=virtual/perl-version-0.780.0

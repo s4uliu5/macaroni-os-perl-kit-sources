@@ -10,7 +10,7 @@ inherit perl-module
 DESCRIPTION="Preparation of Internationalized Strings (RFC 3454)"
 
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 
 RDEPEND="
 	>=virtual/perl-Unicode-Normalize-1

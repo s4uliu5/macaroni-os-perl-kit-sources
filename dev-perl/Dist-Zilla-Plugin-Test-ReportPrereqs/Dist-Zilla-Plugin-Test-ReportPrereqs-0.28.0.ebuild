@@ -8,7 +8,7 @@ inherit perl-module
 
 DESCRIPTION="Report on prerequisite versions during automated testing"
 SLOT="0"
-KEYWORDS="~amd64"
+KEYWORDS="*"
 
 RDEPEND="
 	virtual/perl-CPAN-Meta

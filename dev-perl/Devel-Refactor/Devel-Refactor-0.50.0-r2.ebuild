@@ -10,7 +10,7 @@ inherit perl-module
 DESCRIPTION="Perl extension for refactoring Perl code"
 
 SLOT="0"
-KEYWORDS="~amd64 ~riscv ~x86"
+KEYWORDS="*"
 IUSE="test"
 RESTRICT="!test? ( test )"
 

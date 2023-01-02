@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Parse/write/merge/edit RSS/RDF/Atom syndication feeds"
 
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 
 RDEPEND="
 	>=dev-perl/XML-TreePP-0.390.0

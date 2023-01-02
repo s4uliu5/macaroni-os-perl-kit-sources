@@ -10,7 +10,7 @@ inherit perl-module
 DESCRIPTION="Experimental Perl code highlighting class"
 
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 
 RDEPEND="
 	>=dev-perl/Syntax-Highlight-Engine-Simple-0.20.0

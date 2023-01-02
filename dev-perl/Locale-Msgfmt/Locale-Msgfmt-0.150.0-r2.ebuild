@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Compile .po files to .mo files"
 
 SLOT="0"
-KEYWORDS="~amd64 ~riscv ~x86"
+KEYWORDS="*"
 
 src_prepare() {
 	sed -i -e 's/use inc::Module::Install::DSL/use lib q[.];\nuse inc::Module::Install::DSL/' Makefile.PL ||

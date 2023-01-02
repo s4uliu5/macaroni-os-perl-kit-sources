@@ -10,7 +10,7 @@ inherit perl-module
 DESCRIPTION="Encrypt Data with Cipher Block Chaining Mode"
 
 SLOT="0"
-KEYWORDS="~alpha amd64 arm64 ~ia64 ~mips ppc64 sparc"
+KEYWORDS="*"
 IUSE="test"
 RESTRICT="!test? ( test )"
 

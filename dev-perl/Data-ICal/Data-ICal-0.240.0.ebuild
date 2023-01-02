@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Generates iCalendar (RFC 2445) calendar files"
 
 SLOT="0"
-KEYWORDS="amd64 ~x86"
+KEYWORDS="*"
 IUSE="test"
 RESTRICT="!test? ( test )"
 

@@ -8,7 +8,7 @@ inherit perl-module
 
 DESCRIPTION="A more awesome MakeMaker plugin for Dist::Zilla"
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 
 XBLOCKS="
 	!<=dev-perl/Dist-Zilla-Plugin-MakeMaker-Fallback-0.11.0

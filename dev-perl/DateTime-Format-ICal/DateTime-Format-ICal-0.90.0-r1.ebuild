@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Parse and format iCal datetime and duration strings"
 
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 
 RDEPEND="
 	>=dev-perl/DateTime-0.170.0

@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Mocks LWP::UserAgent"
 
 SLOT="0"
-KEYWORDS="~amd64"
+KEYWORDS="*"
 
 RDEPEND="
 	virtual/perl-Carp

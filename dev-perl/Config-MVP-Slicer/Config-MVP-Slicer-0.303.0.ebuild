@@ -8,7 +8,7 @@ inherit perl-module
 
 DESCRIPTION="Extract embedded plugin config from parent config"
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 IUSE="test"
 RESTRICT="!test? ( test )"
 RDEPEND="

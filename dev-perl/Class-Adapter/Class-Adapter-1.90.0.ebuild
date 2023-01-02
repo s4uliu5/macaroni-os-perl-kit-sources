@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Implementation of the 'Adapter' Design Pattern"
 
 SLOT="0"
-KEYWORDS="~amd64 ~riscv ~x86"
+KEYWORDS="*"
 IUSE="test"
 RESTRICT="!test? ( test )"
 

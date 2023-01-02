@@ -10,7 +10,7 @@ inherit perl-module
 DESCRIPTION="Flexibly parse strings and turn them into DateTime objects"
 
 SLOT="0"
-KEYWORDS="amd64 ~x86"
+KEYWORDS="*"
 
 RDEPEND="
 	dev-perl/DateTime

@@ -8,7 +8,7 @@ inherit perl-module
 
 DESCRIPTION="Check what OS we're running on"
 SLOT="0"
-KEYWORDS="amd64 ~ia64 ppc sparc x86"
+KEYWORDS="*"
 
 RDEPEND="
 	>=dev-perl/File-Find-Rule-0.280.0

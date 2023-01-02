@@ -8,7 +8,7 @@ inherit perl-module
 
 DESCRIPTION="Compare JSON with Test::Deep"
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 
 RDEPEND="
 	dev-perl/Exporter-Lite

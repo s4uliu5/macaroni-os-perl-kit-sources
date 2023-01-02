@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Perl extension for statvfs() and fstatvfs()"
 
 SLOT="0"
-KEYWORDS="amd64 x86"
+KEYWORDS="*"
 
 BDEPEND="virtual/perl-ExtUtils-MakeMaker"
 

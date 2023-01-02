@@ -10,7 +10,7 @@ inherit perl-module
 DESCRIPTION="Interface to Distributed Annotation System"
 
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 
 RDEPEND=">=virtual/perl-IO-Compress-1.0
 	sci-biology/bioperl

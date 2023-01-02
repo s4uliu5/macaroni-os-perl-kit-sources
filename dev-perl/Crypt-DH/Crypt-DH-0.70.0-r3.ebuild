@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Diffie-Hellman key exchange system"
 
 SLOT="0"
-KEYWORDS="amd64 ~hppa x86"
+KEYWORDS="*"
 
 RDEPEND="
 	dev-libs/gmp:0

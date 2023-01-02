@@ -10,7 +10,7 @@ DESCRIPTION="Maketext from already interpolated strings"
 
 SLOT="0"
 LICENSE="CC0-1.0"
-KEYWORDS="amd64 ~hppa ppc x86"
+KEYWORDS="*"
 
 src_prepare() {
 	sed -i -e 's/use inc::Module::Package/use lib q[.];\nuse inc::Module::Package/' Makefile.PL ||

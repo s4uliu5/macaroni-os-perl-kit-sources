@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="An abstract Moose role for setting attributes from a configfile"
 
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 
 RDEPEND="
 	virtual/perl-Carp

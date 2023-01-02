@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Check syntax, presence of use strict; and test coverage"
 
 SLOT="0"
-KEYWORDS="~amd64"
+KEYWORDS="*"
 
 RDEPEND="
 	>=virtual/perl-File-Spec-0.10.0

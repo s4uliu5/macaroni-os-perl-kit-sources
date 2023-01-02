@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Parse error messages from the perl interpreter"
 
 SLOT="0"
-KEYWORDS="~amd64 ~riscv ~x86"
+KEYWORDS="*"
 
 RDEPEND="
 	virtual/perl-Carp

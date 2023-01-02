@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="A Test::Builder based module to ease testing with files and dirs"
 
 SLOT="0"
-KEYWORDS="amd64 ~x86"
+KEYWORDS="*"
 
 RDEPEND="
 	dev-perl/Algorithm-Diff

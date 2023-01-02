@@ -8,7 +8,7 @@ inherit perl-module
 
 DESCRIPTION="Add '-remove' functionality to a bundle"
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 IUSE="test"
 RESTRICT="!test? ( test )"
 RDEPEND="

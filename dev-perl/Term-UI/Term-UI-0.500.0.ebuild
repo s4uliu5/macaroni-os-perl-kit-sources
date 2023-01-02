@@ -8,7 +8,7 @@ inherit perl-module
 
 DESCRIPTION="User interfaces via Term::ReadLine made easy"
 SLOT="0"
-KEYWORDS="amd64 ~x86"
+KEYWORDS="*"
 
 RDEPEND="
 	virtual/perl-Locale-Maketext-Simple

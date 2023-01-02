@@ -8,7 +8,7 @@ inherit perl-module
 
 DESCRIPTION='A non-blocking getaddrinfo() resolver'
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 
 RDEPEND="
 	>=dev-perl/POE-1.311.0

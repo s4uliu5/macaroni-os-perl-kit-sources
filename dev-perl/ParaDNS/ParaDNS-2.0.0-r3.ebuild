@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="a DNS lookup class for the Danga::Socket framework"
 
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 
 RDEPEND="
 	dev-perl/Net-DNS

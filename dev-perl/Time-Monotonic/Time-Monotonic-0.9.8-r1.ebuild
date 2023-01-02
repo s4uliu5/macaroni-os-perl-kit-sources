@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="A clock source that only increments and never jumps"
 
 SLOT="0"
-KEYWORDS="amd64 ~x86"
+KEYWORDS="*"
 
 RDEPEND=""
 BDEPEND="${RDEPEND}

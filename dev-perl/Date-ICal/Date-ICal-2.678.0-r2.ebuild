@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="ICal format date base module for Perl"
 
 SLOT="0"
-KEYWORDS="~alpha amd64 ppc ppc64 x86"
+KEYWORDS="*"
 IUSE="test"
 RESTRICT="!test? ( test )"
 

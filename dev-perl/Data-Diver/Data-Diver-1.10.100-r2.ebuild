@@ -12,4 +12,4 @@ DESCRIPTION="Simple, ad-hoc access to elements of deeply nested structures"
 # https://web.archive.org/web/20200806152714/https://github.com/TyeMcQueen/data-diver/issues/5
 LICENSE="Unlicense"
 SLOT="0"
-KEYWORDS="amd64 ~mips x86"
+KEYWORDS="*"

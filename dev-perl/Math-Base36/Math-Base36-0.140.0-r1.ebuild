@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Encoding and decoding of base36 strings"
 
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 
 DEPEND="
 	test? (

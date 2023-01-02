@@ -11,7 +11,7 @@ inherit perl-module toolchain-funcs
 DESCRIPTION="Object-Oriented Access to ACEDB Databases"
 
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 IUSE="test"
 RESTRICT="!test? ( test ) mirror"
 # License note: Indemnification and Attribution-if-Used bug #718936

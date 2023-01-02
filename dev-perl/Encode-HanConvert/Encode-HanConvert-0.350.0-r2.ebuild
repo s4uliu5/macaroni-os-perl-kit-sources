@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Traditional and Simplified Chinese mappings"
 
 SLOT="0"
-KEYWORDS="amd64 x86"
+KEYWORDS="*"
 
 RDEPEND="
 	>=virtual/perl-Encode-1.410.0

@@ -9,7 +9,7 @@ inherit perl-module
 
 DESCRIPTION="Soap 1.1 XML Compiler"
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 
 RDEPEND="
 	dev-perl/File-Slurper

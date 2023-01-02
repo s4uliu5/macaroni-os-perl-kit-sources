@@ -8,7 +8,7 @@ inherit perl-module
 DESCRIPTION="An object oriented File::Find replacement"
 
 SLOT="0"
-KEYWORDS="~amd64 ~arm ~arm64 ~hppa ~ppc64 ~riscv ~sparc ~x86"
+KEYWORDS="*"
 
 RDEPEND="
 	virtual/perl-Carp

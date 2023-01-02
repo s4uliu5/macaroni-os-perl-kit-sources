@@ -8,7 +8,7 @@ inherit perl-module
 
 DESCRIPTION="Read/write Brotli buffers/streams"
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 
 RDEPEND="
 	dev-perl/File-Slurper

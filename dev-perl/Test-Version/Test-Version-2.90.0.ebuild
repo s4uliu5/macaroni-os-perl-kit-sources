@@ -8,7 +8,7 @@ inherit perl-module
 
 DESCRIPTION="Check to see that version's in modules are sane"
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 
 RDEPEND="
 	virtual/perl-Carp

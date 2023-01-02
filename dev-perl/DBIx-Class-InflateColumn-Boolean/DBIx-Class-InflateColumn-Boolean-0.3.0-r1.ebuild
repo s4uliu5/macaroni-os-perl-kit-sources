@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Auto-create boolean objects from columns"
 
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 
 RDEPEND="
 	>=dev-perl/DBIx-Class-0.80.0

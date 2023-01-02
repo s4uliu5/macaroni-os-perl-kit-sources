@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="A Perl module for reading TNEF files"
 
 SLOT="0"
-KEYWORDS="~alpha amd64 ~hppa ppc ppc64 sparc x86"
+KEYWORDS="*"
 
 RDEPEND="
 	>=dev-perl/MIME-tools-4.109.0

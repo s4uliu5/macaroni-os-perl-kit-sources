@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="An SMTP client supporting TLS and AUTH"
 
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 
 RDEPEND="
 	virtual/perl-IO

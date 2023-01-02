@@ -10,7 +10,7 @@ inherit edos2unix perl-module virtualx
 DESCRIPTION="Manipulate the mouse cursor programmatically"
 
 SLOT="0"
-KEYWORDS="amd64 ~ia64 sparc x86"
+KEYWORDS="*"
 
 RDEPEND="dev-perl/Tk"
 BDEPEND="${RDEPEND}"

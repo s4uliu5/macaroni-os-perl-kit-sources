@@ -10,7 +10,7 @@ inherit perl-module
 DESCRIPTION="Auto-GUI extending Getopt::Long"
 
 SLOT="0"
-KEYWORDS="~amd64 ~arm ~x86"
+KEYWORDS="*"
 
 RDEPEND="
 	virtual/perl-File-Temp

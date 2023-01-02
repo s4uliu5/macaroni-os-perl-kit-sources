@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Abstract Class::DBI's SQL with SQL::Abstract::Limit"
 
 SLOT="0"
-KEYWORDS="~amd64 ~ppc ~x86"
+KEYWORDS="*"
 IUSE="test"
 RESTRICT="!test? ( test )"
 

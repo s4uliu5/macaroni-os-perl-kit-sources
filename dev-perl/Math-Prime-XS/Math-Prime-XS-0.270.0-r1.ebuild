@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Detect and calculate prime numbers with deterministic tests"
 
 SLOT="0"
-KEYWORDS="~amd64 x86"
+KEYWORDS="*"
 
 RDEPEND="
 	dev-perl/boolean

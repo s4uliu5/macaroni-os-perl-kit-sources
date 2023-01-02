@@ -10,7 +10,7 @@ inherit perl-module
 DESCRIPTION="A Perl access to the TCP Wrappers interface"
 
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 IUSE="test"
 RESTRICT="!test? ( test )"
 

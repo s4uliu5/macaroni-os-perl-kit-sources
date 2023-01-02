@@ -10,7 +10,7 @@ inherit perl-module
 DESCRIPTION="change long page list to be shorter and well navigate"
 
 SLOT="0"
-KEYWORDS="amd64 ~x86"
+KEYWORDS="*"
 
 RDEPEND="
 	>=dev-perl/Data-Page-2.0.0

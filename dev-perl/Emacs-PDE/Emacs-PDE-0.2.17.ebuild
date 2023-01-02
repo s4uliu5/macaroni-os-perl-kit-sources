@@ -11,7 +11,7 @@ DESCRIPTION="Perl Develop Environment in Emacs"
 # Some templates are FDL-1.1+
 LICENSE="|| ( Artistic GPL-1+ ) GPL-2+ FDL-1.1+"
 SLOT="0"
-KEYWORDS="~amd64 ~ppc ~ppc64 ~x86"
+KEYWORDS="*"
 
 RDEPEND=">=app-editors/emacs-23.1:*"
 DEPEND="dev-perl/Module-Build"

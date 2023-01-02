@@ -9,4 +9,4 @@ inherit perl-module
 DESCRIPTION="Simple Syntax Highlight Engine"
 
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"

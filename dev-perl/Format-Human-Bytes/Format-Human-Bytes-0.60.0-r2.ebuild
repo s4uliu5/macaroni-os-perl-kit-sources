@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Format a bytecount and make it human readable"
 
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 IUSE="test"
 RESTRICT="!test? ( test )"
 

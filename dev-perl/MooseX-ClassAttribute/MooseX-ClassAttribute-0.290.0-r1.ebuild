@@ -10,7 +10,7 @@ DESCRIPTION="Declare class attributes Moose-style"
 
 LICENSE="Artistic-2"
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 
 RDEPEND="
 	>=dev-perl/Moose-2.0.0

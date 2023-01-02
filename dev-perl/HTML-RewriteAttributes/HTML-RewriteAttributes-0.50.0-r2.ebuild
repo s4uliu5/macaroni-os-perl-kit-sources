@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Perl module for concise attribute rewriting"
 
 SLOT="0"
-KEYWORDS="amd64 ~x86"
+KEYWORDS="*"
 
 RDEPEND="
 	dev-perl/URI

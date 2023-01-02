@@ -8,7 +8,7 @@ inherit perl-module
 
 DESCRIPTION="Uses an mmaped file to act as a shared memory interprocess cache"
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 
 RDEPEND="
 	virtual/perl-Storable

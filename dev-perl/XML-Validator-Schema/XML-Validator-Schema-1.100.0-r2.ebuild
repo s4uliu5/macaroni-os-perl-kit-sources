@@ -10,7 +10,7 @@ inherit perl-module
 DESCRIPTION="Validate XML against a subset of W3C XML Schema"
 
 SLOT="0"
-KEYWORDS="~amd64"
+KEYWORDS="*"
 
 # >= on XML-Sax needed to avoid "miscompilation" (essentially empty install), as newer XML-Sax
 # has the ROOT check fixed. Didn't happen with XML-SAX-Expat, but best to be careful.

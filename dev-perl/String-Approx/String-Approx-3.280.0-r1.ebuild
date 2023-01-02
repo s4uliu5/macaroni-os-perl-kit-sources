@@ -10,4 +10,4 @@ DESCRIPTION="Perl extension for approximate string matching (fuzzy matching)"
 
 LICENSE="|| ( Artistic-2 LGPL-2 )"
 SLOT="0"
-KEYWORDS="~alpha amd64 ~ppc ~ppc64 sparc x86"
+KEYWORDS="*"

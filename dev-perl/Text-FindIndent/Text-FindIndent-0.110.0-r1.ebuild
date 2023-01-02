@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Heuristically determine the indent style"
 
 SLOT="0"
-KEYWORDS="~amd64 ~riscv ~x86"
+KEYWORDS="*"
 
 RDEPEND=""
 BDEPEND="${RDEPEND}

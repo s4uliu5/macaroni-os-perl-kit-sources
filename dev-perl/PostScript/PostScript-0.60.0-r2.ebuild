@@ -9,4 +9,4 @@ inherit perl-module
 DESCRIPTION="An object that may be used to construct a block of text in PostScript"
 
 SLOT="0"
-KEYWORDS="amd64 x86"
+KEYWORDS="*"

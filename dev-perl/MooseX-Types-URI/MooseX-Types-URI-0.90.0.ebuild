@@ -8,7 +8,7 @@ inherit perl-module
 
 DESCRIPTION="URI related types and coercions for Moose"
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 
 RDEPEND="
 	>=dev-perl/MooseX-Types-0.400.0

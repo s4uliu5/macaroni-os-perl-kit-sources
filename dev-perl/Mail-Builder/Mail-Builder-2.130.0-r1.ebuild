@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Easily create plaintext/html e-mail messages with attachments and inline images"
 
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 
 RDEPEND="
 	dev-perl/Class-Load

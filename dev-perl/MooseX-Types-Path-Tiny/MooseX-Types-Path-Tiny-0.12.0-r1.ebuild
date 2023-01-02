@@ -10,7 +10,7 @@ DESCRIPTION="Path::Tiny types and coercions for Moose"
 
 LICENSE="Apache-2.0"
 SLOT="0"
-KEYWORDS="amd64 ~x86"
+KEYWORDS="*"
 
 RDEPEND="
 	>=dev-perl/Moose-2.0.0

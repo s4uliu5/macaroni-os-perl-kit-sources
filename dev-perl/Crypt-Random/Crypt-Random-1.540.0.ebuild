@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Cryptographically Secure, True Random Number Generator"
 
 SLOT="0"
-KEYWORDS="~alpha ~amd64 ~sparc"
+KEYWORDS="*"
 
 RDEPEND="
 	>=dev-perl/Class-Loader-2.0.0

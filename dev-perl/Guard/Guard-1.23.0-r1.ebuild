@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Safe cleanup blocks"
 
 SLOT="0"
-KEYWORDS="amd64 x86"
+KEYWORDS="*"
 IUSE=""
 
 DEPEND="virtual/perl-ExtUtils-MakeMaker"

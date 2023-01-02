@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Cache credentials respecting expiration time for IAM roles"
 
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 
 RDEPEND="
 	dev-perl/DateTime-Format-ISO8601

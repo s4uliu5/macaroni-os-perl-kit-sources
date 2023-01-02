@@ -8,7 +8,7 @@ inherit perl-module
 
 DESCRIPTION="Perform Microsoft NTLM and Basic User Authentication"
 SLOT="0"
-KEYWORDS="amd64 x86"
+KEYWORDS="*"
 
 RDEPEND="
 	virtual/perl-MIME-Base64

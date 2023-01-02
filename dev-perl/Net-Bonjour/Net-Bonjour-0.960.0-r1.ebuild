@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Module for DNS service discovery (Apple's Bonjour)"
 
 SLOT="0"
-KEYWORDS="~amd64 x86"
+KEYWORDS="*"
 IUSE="examples"
 
 RDEPEND="

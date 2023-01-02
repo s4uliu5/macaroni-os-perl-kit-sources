@@ -10,7 +10,7 @@ DESCRIPTION="Perl module to get and parse the Linux .desktop files"
 
 LICENSE="Artistic-2"
 SLOT="0"
-KEYWORDS="amd64 x86"
+KEYWORDS="*"
 
 BDEPEND="
 	dev-perl/Module-Build

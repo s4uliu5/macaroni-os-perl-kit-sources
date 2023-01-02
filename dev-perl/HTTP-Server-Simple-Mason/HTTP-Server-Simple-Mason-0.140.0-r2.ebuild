@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="An abstract baseclass for a standalone mason server"
 
 SLOT="0"
-KEYWORDS="amd64 ~ppc x86"
+KEYWORDS="*"
 
 RDEPEND="
 	dev-perl/Hook-LexWrap

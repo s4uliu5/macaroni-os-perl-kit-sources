@@ -9,7 +9,7 @@ inherit perl-module
 
 DESCRIPTION="Interface to voice modems using vgetty"
 SLOT="0"
-KEYWORDS="amd64 ~x86"
+KEYWORDS="*"
 
 src_test() {
 	local MODULES=(

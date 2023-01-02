@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Simple filtering of RFC2822 message format and headers"
 
 SLOT="0"
-KEYWORDS="~amd64 ~ppc ~ppc64 ~x86"
+KEYWORDS="*"
 
 RDEPEND="
 	dev-perl/Class-Trigger

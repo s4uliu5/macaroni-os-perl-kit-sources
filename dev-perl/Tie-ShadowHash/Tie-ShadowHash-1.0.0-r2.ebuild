@@ -9,4 +9,4 @@ inherit perl-module
 DESCRIPTION="Merge multiple data sources into a hash"
 
 SLOT="0"
-KEYWORDS="amd64 x86"
+KEYWORDS="*"

@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Simple progess bars"
 
 SLOT="0"
-KEYWORDS="amd64 x86"
+KEYWORDS="*"
 
 RDEPEND="
 	dev-perl/Term-ProgressBar-Quiet

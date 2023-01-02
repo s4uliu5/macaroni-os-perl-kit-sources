@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="MogileFS Client using AnyEvent non-blocking IO"
 
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 
 RDEPEND="
 	dev-perl/AnyEvent

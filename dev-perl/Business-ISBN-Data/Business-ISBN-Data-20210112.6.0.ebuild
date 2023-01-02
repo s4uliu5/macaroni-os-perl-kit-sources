@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Data pack for Business::ISBN"
 
 SLOT="0"
-KEYWORDS="amd64 ~arm ~arm64 ~ppc ~riscv ~x86"
+KEYWORDS="*"
 LICENSE="Artistic-2"
 IUSE="test"
 RESTRICT="!test? ( test )"

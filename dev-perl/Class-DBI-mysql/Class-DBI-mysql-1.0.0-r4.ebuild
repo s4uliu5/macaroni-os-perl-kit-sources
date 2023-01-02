@@ -11,7 +11,7 @@ DESCRIPTION="Extensions to Class::DBI for MySQL"
 
 LICENSE="GPL-2+"
 SLOT="0"
-KEYWORDS="amd64 x86"
+KEYWORDS="*"
 
 RDEPEND="
 	>=dev-perl/Class-DBI-0.940.0

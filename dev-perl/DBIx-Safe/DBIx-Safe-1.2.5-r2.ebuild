@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Safer access to your database through a DBI database handle"
 
 SLOT="0"
-KEYWORDS="amd64 x86"
+KEYWORDS="*"
 
 # Note, may be incorrect:
 #  https://bugs.gentoo.org/433601

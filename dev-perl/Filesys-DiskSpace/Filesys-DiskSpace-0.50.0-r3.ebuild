@@ -8,7 +8,7 @@ inherit perl-module
 
 DESCRIPTION="Disk space information"
 SLOT="0"
-KEYWORDS="amd64 ~ppc sparc x86"
+KEYWORDS="*"
 
 src_test() {
 	#https://rt.cpan.org/Ticket/Display.html?id=108971

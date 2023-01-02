@@ -6,7 +6,7 @@ inherit perl-module
 
 DESCRIPTION="An OO interface to Musepack file information and APE tag fields"
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 # License note: says perl 5.8.2 or later
 
 RDEPEND="

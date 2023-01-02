@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="a tool to scan your Perl code for its prerequisites"
 
 SLOT="0"
-KEYWORDS="~amd64"
+KEYWORDS="*"
 
 RDEPEND="
 	dev-perl/Data-Dump

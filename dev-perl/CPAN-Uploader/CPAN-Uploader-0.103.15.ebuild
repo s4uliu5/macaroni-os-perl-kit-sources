@@ -7,7 +7,7 @@ inherit perl-module
 
 DESCRIPTION="upload things to the CPAN"
 SLOT="0"
-KEYWORDS="amd64 ~x86"
+KEYWORDS="*"
 IUSE="test minimal"
 RESTRICT="!test? ( test )"
 

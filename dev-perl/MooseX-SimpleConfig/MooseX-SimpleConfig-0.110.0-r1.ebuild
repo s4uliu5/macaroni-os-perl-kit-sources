@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="A Moose role for setting attributes from a simple configfile"
 
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 
 RDEPEND="
 	dev-perl/MooseX-ConfigFromFile

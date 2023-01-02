@@ -10,7 +10,7 @@ inherit perl-module
 DESCRIPTION="A perl interface to the Twitter API (DEPRECATED)"
 
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 
 RDEPEND="
 	dev-perl/Carp-Clan

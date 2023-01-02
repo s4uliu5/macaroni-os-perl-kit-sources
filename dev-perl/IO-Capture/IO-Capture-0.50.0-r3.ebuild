@@ -9,4 +9,4 @@ inherit perl-module
 DESCRIPTION="Abstract Base Class to build modules to capture output"
 
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"

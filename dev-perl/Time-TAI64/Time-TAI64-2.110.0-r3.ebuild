@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Time manipulation in the TAI64* formats"
 
 SLOT="0"
-KEYWORDS="~amd64 ~ppc ~x86"
+KEYWORDS="*"
 
 RDEPEND=""
 BDEPEND="

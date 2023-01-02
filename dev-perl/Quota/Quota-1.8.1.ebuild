@@ -8,7 +8,7 @@ inherit perl-module toolchain-funcs flag-o-matic
 DESCRIPTION="Perl interface to file system quotas"
 
 SLOT="0"
-KEYWORDS="~amd64"
+KEYWORDS="*"
 IUSE=""
 
 RDEPEND="

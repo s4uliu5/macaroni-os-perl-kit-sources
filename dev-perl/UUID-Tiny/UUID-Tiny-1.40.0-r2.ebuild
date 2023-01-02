@@ -8,7 +8,7 @@ inherit perl-module
 
 DESCRIPTION="Pure Perl UUID Support With Functional Interface"
 SLOT="0"
-KEYWORDS="~amd64"
+KEYWORDS="*"
 
 RDEPEND="virtual/perl-Digest-SHA
 	virtual/perl-Digest-MD5

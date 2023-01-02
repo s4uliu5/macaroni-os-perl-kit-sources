@@ -10,7 +10,7 @@ DESCRIPTION="A Monitor Perl Module"
 
 SLOT="0"
 LICENSE="GPL-2+"
-KEYWORDS="amd64 ppc x86"
+KEYWORDS="*"
 
 RDEPEND="
 	>=net-analyzer/fping-2.2_beta1

@@ -9,7 +9,7 @@ inherit perl-module
 
 DESCRIPTION="Serve static files with HTTP::Server::Simple"
 SLOT="0"
-KEYWORDS="amd64 ~x86"
+KEYWORDS="*"
 
 RDEPEND="
 	>=dev-perl/CGI-3.460.0

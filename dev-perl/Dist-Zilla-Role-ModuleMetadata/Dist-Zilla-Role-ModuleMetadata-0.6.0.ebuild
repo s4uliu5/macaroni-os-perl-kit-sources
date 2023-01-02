@@ -8,7 +8,7 @@ inherit perl-module
 
 DESCRIPTION="A role for plugins that use Module::Metadata"
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 IUSE="test"
 RESTRICT="!test? ( test )"
 

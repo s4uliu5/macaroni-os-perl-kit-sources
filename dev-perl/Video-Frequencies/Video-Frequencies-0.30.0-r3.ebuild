@@ -11,7 +11,7 @@ SRC_URI="mirror://sourceforge/ivtv/${PN}-${DIST_VERSION}.tar.gz"
 
 LICENSE="GPL-2"
 SLOT="0"
-KEYWORDS="amd64 ~ia64 ppc x86"
+KEYWORDS="*"
 
 RDEPEND=""
 DEPEND="${RDEPEND}"

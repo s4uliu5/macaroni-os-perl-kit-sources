@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Faster implementation of HTTP::Headers"
 
 SLOT="0"
-KEYWORDS="~alpha amd64 ~ia64 ppc ppc64 sparc x86"
+KEYWORDS="*"
 
 RDEPEND="
 	dev-perl/HTTP-Date

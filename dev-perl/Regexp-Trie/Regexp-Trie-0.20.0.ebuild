@@ -9,4 +9,4 @@ inherit perl-module
 DESCRIPTION="builds trie-ized regexp"
 
 SLOT="0"
-KEYWORDS="~amd64"
+KEYWORDS="*"

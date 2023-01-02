@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Alien package for the GNU Multiple Precision library"
 
 SLOT="0"
-KEYWORDS="~alpha amd64 ~hppa ~mips ppc x86"
+KEYWORDS="*"
 IUSE="test"
 
 RESTRICT="!test? ( test )"

@@ -10,7 +10,7 @@ inherit perl-module
 DESCRIPTION="Perl extension for access to cdb databases"
 
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 IUSE="test"
 RESTRICT="!test? ( test )"
 

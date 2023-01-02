@@ -10,7 +10,7 @@ DESCRIPTION="Extract data from an HTML table"
 
 LICENSE="GPL-3+"
 SLOT="0"
-KEYWORDS="amd64 ~arm64 ~riscv x86"
+KEYWORDS="*"
 IUSE="test"
 RESTRICT="!test? ( test )"
 

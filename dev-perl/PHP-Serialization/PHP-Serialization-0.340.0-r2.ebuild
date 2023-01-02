@@ -9,4 +9,4 @@ inherit perl-module
 DESCRIPTION="Convert PHP's serialize() into the equivalent Perl structure, and vice versa"
 
 SLOT="0"
-KEYWORDS="~amd64 ~ppc ~x86"
+KEYWORDS="*"

@@ -8,7 +8,7 @@ inherit perl-module
 
 DESCRIPTION="Perl extension to use the zero copy IO syscalls"
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 
 RDEPEND=""
 BDEPEND="${RDEPEND}

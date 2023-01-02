@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Unit testing without external dependencies"
 
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 
 RDEPEND=""
 BDEPEND="dev-perl/Module-Build"

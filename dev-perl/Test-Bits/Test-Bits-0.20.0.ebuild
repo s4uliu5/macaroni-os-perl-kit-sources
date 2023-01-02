@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Provides a bits_is() subroutine for testing binary data"
 LICENSE="Artistic-2"
 SLOT="0"
-KEYWORDS="~amd64 ~riscv ~x86"
+KEYWORDS="*"
 IUSE="test"
 RESTRICT="!test? ( test )"
 

@@ -10,6 +10,6 @@ inherit perl-module
 DESCRIPTION="File locking module for Perl"
 
 SLOT="0"
-KEYWORDS="amd64 ~hppa ppc ppc64 x86"
+KEYWORDS="*"
 
 DIST_TEST=do

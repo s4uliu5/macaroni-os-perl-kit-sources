@@ -10,7 +10,7 @@ DESCRIPTION="Parse a CDDB/freedb data file"
 
 LICENSE="GPL-2+"
 SLOT="0"
-KEYWORDS="~alpha amd64 ~ia64 ppc x86"
+KEYWORDS="*"
 
 PERL_RM_FILES=(
 	"t/pod.t"

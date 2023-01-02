@@ -8,7 +8,7 @@ inherit perl-module
 
 DESCRIPTION="Tests to check your code against best practices"
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 
 RDEPEND="
 	>=dev-perl/Data-Section-0.4.0

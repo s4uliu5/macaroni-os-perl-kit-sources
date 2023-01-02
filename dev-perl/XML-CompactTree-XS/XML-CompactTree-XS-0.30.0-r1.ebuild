@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="a fast builder of compact tree structures from XML documents"
 
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 
 RDEPEND="
 	>=dev-perl/XML-LibXML-1.690.0

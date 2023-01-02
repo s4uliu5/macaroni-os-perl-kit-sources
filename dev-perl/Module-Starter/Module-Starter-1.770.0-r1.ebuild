@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="A simple starter kit for any module"
 
 SLOT="0"
-KEYWORDS="amd64 x86"
+KEYWORDS="*"
 
 RDEPEND="
 	virtual/perl-File-Path

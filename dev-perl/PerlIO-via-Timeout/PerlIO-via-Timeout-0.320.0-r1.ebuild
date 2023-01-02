@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="PerlIO layer that adds read & write timeout to a handle"
 
 SLOT="0"
-KEYWORDS="amd64 ~arm ppc x86"
+KEYWORDS="*"
 
 RDEPEND="
 	>=virtual/perl-Exporter-5.570.0

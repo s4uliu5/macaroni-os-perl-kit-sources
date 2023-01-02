@@ -8,7 +8,7 @@ inherit perl-module
 DESCRIPTION="PerlMol - Perl modules for molecular chemistry"
 
 SLOT="0"
-KEYWORDS="~amd64"
+KEYWORDS="*"
 IUSE=""
 
 RDEPEND="

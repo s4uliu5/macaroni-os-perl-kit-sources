@@ -10,7 +10,7 @@ inherit perl-module
 DESCRIPTION="Support for the SSH 2 protocol via libssh2"
 
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 IUSE="gcrypt"
 
 RDEPEND="

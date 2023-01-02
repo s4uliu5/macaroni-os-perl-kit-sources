@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Extremely light weight SQLite-specific schema migration"
 
 SLOT="0"
-KEYWORDS="~amd64 ~riscv ~x86"
+KEYWORDS="*"
 
 RDEPEND="
 	>=dev-perl/Params-Util-0.370.0

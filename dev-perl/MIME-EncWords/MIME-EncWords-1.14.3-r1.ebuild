@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Deal with RFC 2047 encoded words (improved)"
 
 SLOT="0"
-KEYWORDS="amd64 ~ppc x86"
+KEYWORDS="*"
 
 RDEPEND="
 	>=virtual/perl-MIME-Base64-2.130.0

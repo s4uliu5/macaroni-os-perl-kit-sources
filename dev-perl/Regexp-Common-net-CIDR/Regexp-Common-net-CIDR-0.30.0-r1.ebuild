@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Provides patterns for CIDR blocks"
 
 SLOT="0"
-KEYWORDS="amd64 ~x86"
+KEYWORDS="*"
 
 RDEPEND="
 	dev-perl/Regexp-Common

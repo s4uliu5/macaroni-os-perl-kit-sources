@@ -8,7 +8,7 @@ inherit perl-module
 
 DESCRIPTION="get the full path to a locally installed module"
 SLOT="0"
-KEYWORDS="amd64 ~x86"
+KEYWORDS="*"
 
 RDEPEND="
 	virtual/perl-File-Spec

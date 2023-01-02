@@ -10,7 +10,7 @@ inherit perl-module
 DESCRIPTION="Test external commands (nearly) as easily as loaded modules"
 
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 
 RDEPEND=""
 BDEPEND="${RDEPEND}

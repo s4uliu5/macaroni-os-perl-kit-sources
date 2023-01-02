@@ -7,7 +7,7 @@ inherit perl-module
 
 DESCRIPTION="Find clusters inside a set of points"
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 # License note: says 'perl 5.8.8 or any later' bug #718946
 IUSE="test"
 RESTRICT="!test? ( test )"

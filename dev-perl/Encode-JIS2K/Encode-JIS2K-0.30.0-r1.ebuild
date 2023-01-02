@@ -10,7 +10,7 @@ inherit perl-module
 DESCRIPTION="JIS X 0212 (aka JIS 2000) Encodings"
 
 SLOT="0"
-KEYWORDS="amd64 ~arm ~arm64 ~ppc ~riscv ~x86"
+KEYWORDS="*"
 
 RDEPEND="
 	>=virtual/perl-Encode-1.410.0

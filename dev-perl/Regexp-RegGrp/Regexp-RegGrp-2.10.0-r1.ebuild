@@ -8,7 +8,7 @@ inherit perl-module
 
 DESCRIPTION="Groups a regular expressions collection"
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 
 RDEPEND=""
 BDEPEND="${RDEPEND}

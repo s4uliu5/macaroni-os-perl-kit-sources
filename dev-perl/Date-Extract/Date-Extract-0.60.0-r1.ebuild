@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Extract probable dates from strings"
 
 SLOT="0"
-KEYWORDS="amd64"
+KEYWORDS="*"
 
 RDEPEND="
 	virtual/perl-Carp

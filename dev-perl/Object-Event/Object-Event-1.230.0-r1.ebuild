@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="A class that provides an event callback interface"
 
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 
 RDEPEND="
 	>=dev-perl/AnyEvent-3.500.0

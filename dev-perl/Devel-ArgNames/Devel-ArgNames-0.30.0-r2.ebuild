@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Figure out the names of variables passed into subroutines"
 
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 IUSE="test"
 RESTRICT="!test? ( test )"
 

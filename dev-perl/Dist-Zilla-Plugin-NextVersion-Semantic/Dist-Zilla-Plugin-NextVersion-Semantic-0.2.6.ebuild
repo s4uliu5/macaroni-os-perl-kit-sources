@@ -7,7 +7,7 @@ inherit perl-module
 
 DESCRIPTION="update the next version, semantic-wise"
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 IUSE="test"
 RESTRICT="!test? ( test )"
 

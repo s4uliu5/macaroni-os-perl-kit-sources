@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Code shared by the MaxMind DB reader and writer modules"
 LICENSE="Artistic-2"
 SLOT="0"
-KEYWORDS="~amd64 ~riscv ~x86"
+KEYWORDS="*"
 IUSE="test"
 RESTRICT="!test? ( test )"
 

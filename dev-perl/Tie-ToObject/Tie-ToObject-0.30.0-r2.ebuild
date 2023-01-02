@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Tie to an existing object"
 
 SLOT="0"
-KEYWORDS="~amd64 ~x86 ~x64-macos"
+KEYWORDS="*"
 
 RDEPEND=""
 BDEPEND="test? ( >=virtual/perl-Test-Simple-1.1.10 )"

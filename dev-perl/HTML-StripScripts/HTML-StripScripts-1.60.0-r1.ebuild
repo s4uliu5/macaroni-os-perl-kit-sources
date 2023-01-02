@@ -9,4 +9,4 @@ inherit perl-module
 DESCRIPTION="Strip scripting constructs out of HTML"
 
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"

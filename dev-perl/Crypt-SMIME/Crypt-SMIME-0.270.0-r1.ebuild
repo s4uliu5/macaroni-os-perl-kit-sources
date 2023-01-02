@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="S/MIME message signing, verification, encryption and decryption"
 
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 IUSE="test minimal"
 RESTRICT="!test? ( test )"
 

@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Module for sending mails with attachments through an SMTP server"
 
 SLOT="0"
-KEYWORDS="amd64 ~ppc x86"
+KEYWORDS="*"
 IUSE="minimal"
 
 RDEPEND="

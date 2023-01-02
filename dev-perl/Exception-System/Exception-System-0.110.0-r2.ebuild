@@ -10,7 +10,7 @@ inherit perl-module
 DESCRIPTION="Exception class for system or library calls"
 
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 IUSE="test"
 RESTRICT="!test? ( test )"
 

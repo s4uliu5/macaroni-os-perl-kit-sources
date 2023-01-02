@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Useful base class for deriving other modules"
 
 SLOT="0"
-KEYWORDS="~amd64 ~x86 ~x86-solaris"
+KEYWORDS="*"
 IUSE="test"
 RESTRICT="!test? ( test )"
 

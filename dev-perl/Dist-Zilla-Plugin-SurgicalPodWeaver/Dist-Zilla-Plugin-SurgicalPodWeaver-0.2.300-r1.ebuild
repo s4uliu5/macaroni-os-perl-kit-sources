@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Surgically apply PodWeaver"
 
 SLOT="0"
-KEYWORDS="amd64 ~x86"
+KEYWORDS="*"
 
 RDEPEND="
 	dev-perl/Dist-Zilla-Plugin-PodWeaver

@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Accurately serialize a data structure as Perl code"
 
 SLOT="0"
-KEYWORDS="~amd64 ~arm ~ppc ~x86"
+KEYWORDS="*"
 IUSE="test"
 RESTRICT="!test? ( test )"
 

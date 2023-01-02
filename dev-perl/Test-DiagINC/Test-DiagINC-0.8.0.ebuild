@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="List modules and versions loaded if tests fail"
 
 SLOT="0"
-KEYWORDS="amd64 ~x86"
+KEYWORDS="*"
 
 RDEPEND="
 	virtual/perl-File-Spec

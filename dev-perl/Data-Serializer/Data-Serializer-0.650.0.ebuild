@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Modules that serialize data structures"
 # License note: "perl 5.8.2 or later"
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 IUSE="test"
 RESTRICT="!test? ( test )"
 

@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="details of the floating point data type"
 
 SLOT="0"
-KEYWORDS="~amd64 x86"
+KEYWORDS="*"
 
 RDEPEND="
 	virtual/perl-Carp

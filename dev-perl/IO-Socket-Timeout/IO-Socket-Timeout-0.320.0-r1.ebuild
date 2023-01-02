@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="IO::Socket with read/write timeout"
 
 SLOT="0"
-KEYWORDS="amd64 ~arm ppc x86"
+KEYWORDS="*"
 
 RDEPEND="
 	>=dev-perl/PerlIO-via-Timeout-0.320.0

@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Locking with flock wrapper for DB_File"
 
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 
 RDEPEND="virtual/perl-DB_File"
 BDEPEND="${RDEPEND}"

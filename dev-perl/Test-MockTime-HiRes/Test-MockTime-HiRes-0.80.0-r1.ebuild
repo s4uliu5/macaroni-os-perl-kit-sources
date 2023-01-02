@@ -8,7 +8,7 @@ inherit perl-module
 
 DESCRIPTION="Replace actual time with simulated high resolution time"
 SLOT="0"
-KEYWORDS="~alpha amd64 ~ia64 ppc ppc64 sparc x86"
+KEYWORDS="*"
 
 RDEPEND="
 	dev-perl/Test-MockTime

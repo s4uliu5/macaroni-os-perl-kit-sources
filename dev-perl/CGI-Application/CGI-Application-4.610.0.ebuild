@@ -8,7 +8,7 @@ inherit perl-module
 
 DESCRIPTION="Framework for building reusable web-applications"
 SLOT="0"
-KEYWORDS="amd64 ~x86"
+KEYWORDS="*"
 IUSE="minimal test"
 RESTRICT="!test? ( test )"
 RDEPEND="

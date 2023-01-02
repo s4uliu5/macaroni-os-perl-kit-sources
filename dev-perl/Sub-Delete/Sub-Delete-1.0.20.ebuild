@@ -8,7 +8,7 @@ inherit perl-module
 
 DESCRIPTION="Perl module enabling one to delete subroutines"
 SLOT="0"
-KEYWORDS="amd64 ~riscv x86 ~x64-macos"
+KEYWORDS="*"
 
 RDEPEND="
 	>=virtual/perl-Exporter-5.570.0

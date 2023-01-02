@@ -9,7 +9,7 @@ inherit perl-module
 
 DESCRIPTION="Low Level MultiPart MIME HTTP parser"
 SLOT="0"
-KEYWORDS="~alpha amd64 ~ia64 ppc ppc64 sparc x86"
+KEYWORDS="*"
 
 RDEPEND="
 	virtual/perl-Carp

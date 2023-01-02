@@ -8,7 +8,7 @@ inherit perl-module
 
 DESCRIPTION='Access or create XML from fields, data and URLs.'
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 
 RDEPEND="
 	>=dev-perl/Object-MultiType-0.30.0

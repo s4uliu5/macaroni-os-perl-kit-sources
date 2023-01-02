@@ -9,6 +9,6 @@ inherit perl-module
 DESCRIPTION="Backslash escapes, quoted phrase, word elision, etc"
 
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 
 PERL_RM_FILES=( "t/91-pod.t" "t/92-pod-coverage.t" )

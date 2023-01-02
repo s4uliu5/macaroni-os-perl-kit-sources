@@ -10,4 +10,4 @@ inherit perl-module
 DESCRIPTION="Returns a content of directory as XML"
 
 SLOT="0"
-KEYWORDS="~amd64"
+KEYWORDS="*"

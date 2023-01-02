@@ -8,7 +8,7 @@ inherit perl-module
 
 DESCRIPTION='Case preserving but case insensitive hash table'
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 
 RDEPEND="
 	virtual/perl-Carp

@@ -9,4 +9,4 @@ inherit perl-module
 DESCRIPTION="Extension for easy multiple module imports"
 
 SLOT="0"
-KEYWORDS="amd64 ~ia64 x86"
+KEYWORDS="*"

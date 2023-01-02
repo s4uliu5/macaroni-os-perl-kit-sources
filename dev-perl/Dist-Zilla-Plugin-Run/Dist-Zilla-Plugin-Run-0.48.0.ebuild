@@ -8,7 +8,7 @@ inherit perl-module
 
 DESCRIPTION="Run external commands and code at specific phases of Dist::Zilla"
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 IUSE="test"
 RESTRICT="!test? ( test )"
 RDEPEND="

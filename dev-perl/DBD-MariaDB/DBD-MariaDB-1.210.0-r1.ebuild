@@ -8,7 +8,7 @@ inherit perl-module
 
 DESCRIPTION="MariaDB and MySQL driver for the Perl5 Database Interface (DBI)"
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 IUSE="test +mariadb mysql minimal"
 RESTRICT="!test? ( test )"
 REQUIRED_USE="^^ ( mysql mariadb )"

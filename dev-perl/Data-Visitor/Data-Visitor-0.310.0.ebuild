@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Visitor style traversal of Perl data structures"
 
 SLOT="0"
-KEYWORDS="~amd64 ~x86 ~x64-macos"
+KEYWORDS="*"
 IUSE="test"
 RESTRICT="!test? ( test )"
 

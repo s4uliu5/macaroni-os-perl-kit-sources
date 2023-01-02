@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Extract audio from Flash Videos"
 
 SLOT="0"
-KEYWORDS="amd64 x86"
+KEYWORDS="*"
 
 RDEPEND="
 	dev-perl/Moose

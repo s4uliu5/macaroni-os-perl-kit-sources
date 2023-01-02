@@ -9,4 +9,4 @@ inherit perl-module
 DESCRIPTION="The Perl Stat-lsMode Module"
 
 SLOT="0"
-KEYWORDS="amd64 ~hppa ~ia64 ppc ppc64 sparc x86"
+KEYWORDS="*"

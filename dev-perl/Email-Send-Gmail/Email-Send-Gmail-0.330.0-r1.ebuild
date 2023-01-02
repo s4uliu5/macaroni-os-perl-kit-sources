@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Send Messages using Gmail"
 
 SLOT="0"
-KEYWORDS="amd64 ~mips x86"
+KEYWORDS="*"
 IUSE="test"
 RESTRICT="!test? ( test )"
 

@@ -8,7 +8,7 @@ inherit perl-module
 
 DESCRIPTION="Send UTF-8 HTML and text email using templates"
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 
 RDEPEND="
 	>=dev-perl/Mail-Builder-1.120.0

@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Correctly case a person's name from UPERCASE or lowcase"
 
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 
 RDEPEND="
 	virtual/perl-Carp

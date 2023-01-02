@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Configuration using Java style properties"
 
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 IUSE="test"
 RESTRICT="!test? ( test )"
 

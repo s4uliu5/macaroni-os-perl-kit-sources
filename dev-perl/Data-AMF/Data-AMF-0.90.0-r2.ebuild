@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="(de)serializer perl module for Adobe's AMF (Action Message Format)"
 
 SLOT="0"
-KEYWORDS="amd64 x86"
+KEYWORDS="*"
 IUSE="test"
 RESTRICT="!test? ( test )"
 

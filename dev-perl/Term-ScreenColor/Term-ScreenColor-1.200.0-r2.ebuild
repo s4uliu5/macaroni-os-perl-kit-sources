@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="A Term::Screen based screen positioning and coloring module"
 
 SLOT="0"
-KEYWORDS="amd64 ~s390 x86"
+KEYWORDS="*"
 
 RDEPEND="
 	>=dev-perl/Term-Screen-1.30.0

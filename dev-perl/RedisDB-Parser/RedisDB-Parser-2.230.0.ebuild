@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Redis protocol parser for RedisDB"
 
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 
 RDEPEND="
 	>=virtual/perl-Encode-2.100.0

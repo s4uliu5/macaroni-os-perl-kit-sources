@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Minimalist PBKDF2 (RFC 2898) with HMAC-SHA1 or HMAC-SHA2"
 
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 LICENSE="Apache-2.0"
 
 RDEPEND="

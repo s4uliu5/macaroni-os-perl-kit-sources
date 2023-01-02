@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Reply to a Message"
 
 SLOT="0"
-KEYWORDS="amd64 ppc ppc64 x86"
+KEYWORDS="*"
 
 RDEPEND="
 	>=dev-perl/Email-Abstract-2.10.0

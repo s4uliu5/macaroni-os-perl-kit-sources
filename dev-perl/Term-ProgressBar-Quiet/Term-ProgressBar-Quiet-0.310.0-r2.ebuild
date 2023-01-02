@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Provide a progress meter if run interactively"
 
 SLOT="0"
-KEYWORDS="amd64 x86"
+KEYWORDS="*"
 
 RDEPEND="
 	dev-perl/IO-Interactive

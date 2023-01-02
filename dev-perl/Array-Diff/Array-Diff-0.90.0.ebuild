@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Find the differences between two arrays"
 
 SLOT="0"
-KEYWORDS="~amd64"
+KEYWORDS="*"
 
 RDEPEND="
 	>=dev-perl/Algorithm-Diff-1.190.0

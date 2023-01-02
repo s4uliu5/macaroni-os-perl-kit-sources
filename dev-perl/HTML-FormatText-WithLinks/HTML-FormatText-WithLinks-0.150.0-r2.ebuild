@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="HTML to text conversion with links as footnotes"
 
 SLOT="0"
-KEYWORDS="amd64"
+KEYWORDS="*"
 IUSE="test"
 RESTRICT="!test? ( test )"
 

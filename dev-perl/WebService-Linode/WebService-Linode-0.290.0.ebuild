@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Perl interface to the Linode.com API"
 
 SLOT="0"
-KEYWORDS="amd64 x86"
+KEYWORDS="*"
 
 RDEPEND="
 	dev-perl/JSON

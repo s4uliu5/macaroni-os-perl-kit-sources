@@ -7,4 +7,4 @@ inherit perl-module
 
 DESCRIPTION="Recursive diff for perl structures"
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"

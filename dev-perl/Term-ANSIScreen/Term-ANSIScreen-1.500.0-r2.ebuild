@@ -10,6 +10,6 @@ DESCRIPTION="Terminal control using ANSI escape sequences"
 
 LICENSE="CC0-1.0"
 SLOT="0"
-KEYWORDS="amd64 ~hppa ~ppc x86"
+KEYWORDS="*"
 
 PATCHES=( "${FILESDIR}"/${PN}-1.50-no-dot-inc.patch )

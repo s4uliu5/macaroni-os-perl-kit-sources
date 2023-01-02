@@ -8,7 +8,7 @@ inherit perl-module
 
 DESCRIPTION="LDAP server side protocol handling"
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 
 PERL_RM_FILES=(
 	t/02-pod.t

@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="POD Object Model"
 
 SLOT="0"
-KEYWORDS="~amd64 ~riscv ~x86"
+KEYWORDS="*"
 
 RDEPEND="virtual/perl-parent"
 BDEPEND="

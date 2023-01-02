@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Perl extension for detecting mailing list messages"
 
 SLOT="0"
-KEYWORDS="amd64 ppc x86"
+KEYWORDS="*"
 
 RDEPEND="
 	dev-perl/URI

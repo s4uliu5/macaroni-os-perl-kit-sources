@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="wrapper to libm functions"
 
 SLOT="0"
-KEYWORDS="~amd64 x86"
+KEYWORDS="*"
 
 RDEPEND="
 	virtual/perl-AutoLoader

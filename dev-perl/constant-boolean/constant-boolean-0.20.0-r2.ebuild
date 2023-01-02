@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Define TRUE and FALSE constants"
 
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 
 RDEPEND="
 	>=dev-perl/Symbol-Util-0.20.0

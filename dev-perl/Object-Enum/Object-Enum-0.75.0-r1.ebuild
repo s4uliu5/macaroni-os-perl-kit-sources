@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Replacement for if (\$foo eq 'bar')"
 
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 
 RDEPEND="
 	dev-perl/Sub-Install

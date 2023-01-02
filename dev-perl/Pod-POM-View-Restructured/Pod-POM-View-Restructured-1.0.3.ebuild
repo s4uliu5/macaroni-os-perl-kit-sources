@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="View for Pod::POM that outputs reStructuredText"
 
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 
 RDEPEND="
 	virtual/perl-Carp

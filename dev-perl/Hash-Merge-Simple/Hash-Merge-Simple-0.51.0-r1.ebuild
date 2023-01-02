@@ -8,7 +8,7 @@ inherit perl-module
 
 DESCRIPTION="Recursively merge two or more hashes, simply"
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 
 RDEPEND="
 	dev-perl/Clone

@@ -8,7 +8,7 @@ inherit perl-module
 
 DESCRIPTION="Test::More functions for HTTP::Server::Simple"
 SLOT="0"
-KEYWORDS="amd64 ~x86"
+KEYWORDS="*"
 
 RDEPEND="
 	dev-perl/HTTP-Server-Simple

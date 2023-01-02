@@ -8,7 +8,7 @@ inherit perl-module
 
 DESCRIPTION="a simple wrapper around Log::Dispatch"
 SLOT="0"
-KEYWORDS="amd64 ~x86"
+KEYWORDS="*"
 IUSE="minimal"
 
 # r: Log::Dispatch::File -> Log-Dispatch

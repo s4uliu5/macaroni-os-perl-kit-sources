@@ -10,7 +10,7 @@ inherit perl-module
 DESCRIPTION="Sort IP v4 addresses"
 
 SLOT="0"
-KEYWORDS="~amd64"
+KEYWORDS="*"
 
 RDEPEND="
 	>=dev-perl/Sort-Key-1.280.0

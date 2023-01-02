@@ -11,7 +11,7 @@ DESCRIPTION="Simple interface to create and store data in RRD files"
 SRC_URI+=" https://dev.gentoo.org/~kentnl/distfiles/${PN}-${DIST_VERSION}-patches-1.tar.xz"
 
 SLOT="0"
-KEYWORDS="~amd64"
+KEYWORDS="*"
 
 RDEPEND="
 	net-analyzer/rrdtool[graph,perl]

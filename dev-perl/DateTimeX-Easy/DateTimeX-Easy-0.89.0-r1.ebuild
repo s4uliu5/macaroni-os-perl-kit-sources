@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Parse a date/time string using the best method available"
 
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 IUSE="test"
 RESTRICT="!test? ( test )"
 

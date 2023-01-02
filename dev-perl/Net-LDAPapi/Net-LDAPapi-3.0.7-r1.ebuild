@@ -10,7 +10,7 @@ DESCRIPTION="Perl5 Module Supporting LDAP API"
 HOMEPAGE="https://sourceforge.net/projects/net-ldapapi/
 	http://search.cpan.org/~mishikal/Net-LDAPapi/"
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 IUSE=""
 # LICENSE is given on the corresponding sourceforge project and matches the
 # default cpan/perl license

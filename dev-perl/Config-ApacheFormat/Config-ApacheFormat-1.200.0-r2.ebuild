@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="use Apache format config files"
 
 SLOT="0"
-KEYWORDS="~alpha amd64 ~ia64 ~ppc sparc x86"
+KEYWORDS="*"
 
 RDEPEND="
 	>=dev-perl/Class-MethodMaker-1.80.0

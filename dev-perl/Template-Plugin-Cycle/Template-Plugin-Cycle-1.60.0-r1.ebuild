@@ -10,7 +10,7 @@ inherit perl-module
 DESCRIPTION="Cyclically insert into a Template from a sequence of values"
 
 SLOT="0"
-KEYWORDS="~amd64"
+KEYWORDS="*"
 
 RDEPEND="
 	>=dev-perl/Params-Util-1.60.0

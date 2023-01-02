@@ -8,4 +8,4 @@ inherit perl-module
 
 DESCRIPTION="Generate probabilities and quantiles from statistical functions"
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"

@@ -8,7 +8,7 @@ inherit perl-module
 
 DESCRIPTION="Sane APIs for IP addresses and networks"
 SLOT="0"
-KEYWORDS="~amd64"
+KEYWORDS="*"
 IUSE="test"
 RESTRICT="!test? ( test )"
 

@@ -11,4 +11,4 @@ DESCRIPTION="Cisco IP Phone interface using XML Objects"
 
 LICENSE="Artistic"
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"

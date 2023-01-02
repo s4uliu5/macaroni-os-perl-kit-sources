@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="A client library for the Linux Infrared Remote Control (LIRC)"
 
 SLOT="0"
-KEYWORDS="amd64 ~x86"
+KEYWORDS="*"
 
 RDEPEND="
 	virtual/perl-Carp

@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Attributes with aliases for constructor arguments"
 
 SLOT="0"
-KEYWORDS="~amd64 ~x86 ~x64-macos"
+KEYWORDS="*"
 
 RDEPEND="
 	dev-perl/Moose

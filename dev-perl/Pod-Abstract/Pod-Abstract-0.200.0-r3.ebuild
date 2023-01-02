@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Abstract document tree for Perl POD documents"
 
 SLOT="0"
-KEYWORDS="~amd64 ~riscv ~x86"
+KEYWORDS="*"
 
 RDEPEND="dev-perl/IO-String
 	virtual/perl-Scalar-List-Utils

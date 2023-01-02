@@ -8,7 +8,7 @@ inherit perl-module
 
 DESCRIPTION="Lightweight implementation logger for Log::Report"
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 
 RDEPEND="
 	>=dev-perl/String-Print-0.910.0

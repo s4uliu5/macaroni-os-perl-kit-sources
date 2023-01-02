@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Moo types for numbers"
 
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 
 RDEPEND="
 	>=dev-perl/MooX-Types-MooseLike-0.230.0

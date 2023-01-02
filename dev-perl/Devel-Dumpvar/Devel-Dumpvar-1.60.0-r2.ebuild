@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Pure-OO reimplementation of dumpvar.pl"
 
 SLOT="0"
-KEYWORDS="~amd64 ~riscv ~x86"
+KEYWORDS="*"
 IUSE="test"
 RESTRICT="!test? ( test )"
 

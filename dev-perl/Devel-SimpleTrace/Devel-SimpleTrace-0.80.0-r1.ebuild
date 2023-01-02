@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="See where you code warns and dies using stack traces"
 
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 
 RDEPEND="
 	virtual/perl-Data-Dumper

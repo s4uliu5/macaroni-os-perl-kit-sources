@@ -9,7 +9,7 @@ inherit desktop perl-module
 DESCRIPTION="A perl module for reading, writing, and manipulating hugin script files"
 
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 IUSE="gui"
 
 RDEPEND="

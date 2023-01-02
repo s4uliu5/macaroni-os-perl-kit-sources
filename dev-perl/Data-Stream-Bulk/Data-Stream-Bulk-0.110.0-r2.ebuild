@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="N at a time iteration API"
 
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 IUSE="test"
 RESTRICT="!test? ( test )"
 

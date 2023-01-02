@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Simple percent Encoding/Decoding"
 
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 
 RDEPEND="
 	>=virtual/perl-Encode-2.120.0

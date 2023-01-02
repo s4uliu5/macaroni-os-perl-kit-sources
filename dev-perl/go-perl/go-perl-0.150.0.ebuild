@@ -13,7 +13,7 @@ SRC_URI="${SRC_URI}
 "
 
 SLOT="0"
-KEYWORDS="~amd64"
+KEYWORDS="*"
 IUSE=""
 
 RDEPEND=">=dev-perl/Data-Stag-0.11"

@@ -8,7 +8,7 @@ inherit perl-module
 DESCRIPTION="A simple client for interacting with RESTful http/https resources"
 
 SLOT="0"
-KEYWORDS="~amd64"
+KEYWORDS="*"
 
 RDEPEND="
 	dev-perl/LWP-Protocol-https

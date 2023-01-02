@@ -10,7 +10,7 @@ DESCRIPTION="routines to display tabular data in several formats"
 
 SLOT="0"
 LICENSE="GPL-2+"
-KEYWORDS="~alpha amd64 ~ia64 ppc sparc x86"
+KEYWORDS="*"
 
 BDEPEND="virtual/perl-ExtUtils-MakeMaker"
 

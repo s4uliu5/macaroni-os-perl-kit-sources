@@ -9,7 +9,7 @@ inherit perl-module
 
 DESCRIPTION="extension to generate cryptographically-secure random bytes"
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 IUSE="minimal test"
 RESTRICT="!test? ( test )"
 

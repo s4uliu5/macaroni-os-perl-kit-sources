@@ -10,4 +10,4 @@ DESCRIPTION="File stat bit mask constants"
 
 LICENSE="GPL-2+"
 SLOT="0"
-KEYWORDS="amd64 ~s390 x86"
+KEYWORDS="*"

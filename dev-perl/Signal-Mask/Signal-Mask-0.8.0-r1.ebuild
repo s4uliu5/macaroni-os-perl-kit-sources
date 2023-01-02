@@ -10,7 +10,7 @@ inherit perl-module
 DESCRIPTION="Signal masks made easy"
 
 SLOT="0"
-KEYWORDS="amd64 ~x86"
+KEYWORDS="*"
 IUSE="minimal"
 
 RDEPEND="

@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="deep_search_where() method for Class::DBI"
 
 SLOT="0"
-KEYWORDS="~amd64 ~x86 ~x86-solaris"
+KEYWORDS="*"
 IUSE="test"
 RESTRICT="!test? ( test )"
 

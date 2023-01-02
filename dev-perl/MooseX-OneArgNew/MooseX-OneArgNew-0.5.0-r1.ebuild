@@ -8,7 +8,7 @@ inherit perl-module
 
 DESCRIPTION="teach ->new to accept single, non-hashref arguments"
 SLOT="0"
-KEYWORDS="amd64 ~x86"
+KEYWORDS="*"
 IUSE="minimal"
 
 RDEPEND="

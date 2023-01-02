@@ -8,7 +8,7 @@ inherit perl-module
 
 DESCRIPTION="XML::RSS with XML::LibXML"
 SLOT="0"
-KEYWORDS="amd64 ~x86"
+KEYWORDS="*"
 IUSE="minimal"
 
 RDEPEND="

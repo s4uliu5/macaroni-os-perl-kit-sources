@@ -8,7 +8,7 @@ inherit perl-module
 
 DESCRIPTION="Temporary directories that stick around when tests fail"
 SLOT="0"
-KEYWORDS="amd64 x86"
+KEYWORDS="*"
 
 RDEPEND="
 	virtual/perl-Carp

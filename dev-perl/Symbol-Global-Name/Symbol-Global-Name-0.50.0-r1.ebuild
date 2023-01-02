@@ -10,7 +10,7 @@ DESCRIPTION="Finds name and type of a global variable"
 
 LICENSE="Artistic-2"
 SLOT="0"
-KEYWORDS="amd64"
+KEYWORDS="*"
 
 RDEPEND=""
 BDEPEND="${RDEPEND}

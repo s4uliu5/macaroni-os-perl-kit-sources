@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Syndication feed auto-discovery"
 
 SLOT="0"
-KEYWORDS="amd64 ~x86"
+KEYWORDS="*"
 IUSE="test"
 RESTRICT="!test? ( test )"
 

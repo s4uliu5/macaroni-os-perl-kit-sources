@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Tool to merge PRs from the Gentoo Github repository"
 HOMEPAGE="https://github.com/monsieurp/Gentoo-App-Pram"
 SLOT="0"
-KEYWORDS="amd64 ~arm x86"
+KEYWORDS="*"
 
 RDEPEND="
 	dev-vcs/git

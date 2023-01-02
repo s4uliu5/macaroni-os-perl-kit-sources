@@ -9,4 +9,4 @@ inherit perl-module
 DESCRIPTION="run-time properties on scalar variables"
 
 SLOT="0"
-KEYWORDS="amd64 ~arm ~arm64 ~hppa ~ia64 ~ppc ~riscv sparc x86 ~amd64-linux ~x86-linux ~ppc-macos"
+KEYWORDS="*"

@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Perl module to parse vFile formatted files into data structures"
 
 SLOT="0"
-KEYWORDS="amd64 ~x86"
+KEYWORDS="*"
 
 RDEPEND="dev-perl/Class-Accessor-Chained"
 BDEPEND="${RDEPEND}

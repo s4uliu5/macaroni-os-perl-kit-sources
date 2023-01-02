@@ -8,7 +8,7 @@ inherit perl-module
 
 DESCRIPTION="Test the Kwalitee of a distribution before you release it"
 SLOT="0"
-KEYWORDS="~amd64"
+KEYWORDS="*"
 
 RDEPEND="
 	virtual/perl-Exporter

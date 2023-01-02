@@ -11,7 +11,7 @@ HOMEPAGE="http://sdl.perl.org/ https://search.cpan.org/dist/SDL/ https://github.
 
 LICENSE="GPL-2 OFL-1.1"
 SLOT="0"
-KEYWORDS="amd64 ~hppa x86"
+KEYWORDS="*"
 
 RDEPEND="
 	>=dev-perl/Alien-SDL-1.446

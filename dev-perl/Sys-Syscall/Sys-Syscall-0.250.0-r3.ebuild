@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Access system calls that Perl doesn't normally provide access to"
 
 SLOT="0"
-KEYWORDS="amd64 ~ppc x86"
+KEYWORDS="*"
 
 src_prepare() {
 	# https://rt.cpan.org/Ticket/Display.html?id=118696

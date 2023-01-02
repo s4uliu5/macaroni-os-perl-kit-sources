@@ -9,7 +9,7 @@ inherit perl-module
 
 DESCRIPTION="A date object, with as little code as possible"
 SLOT="0"
-KEYWORDS="~amd64"
+KEYWORDS="*"
 IUSE="test"
 RESTRICT="!test? ( test )"
 

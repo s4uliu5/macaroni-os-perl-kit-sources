@@ -9,7 +9,7 @@ inherit perl-module
 
 DESCRIPTION="Perl implementation of GNTP Protocol (Client Part)"
 SLOT="0"
-KEYWORDS="~amd64 x86"
+KEYWORDS="*"
 
 RDEPEND="
 	examples? ( virtual/perl-Encode )

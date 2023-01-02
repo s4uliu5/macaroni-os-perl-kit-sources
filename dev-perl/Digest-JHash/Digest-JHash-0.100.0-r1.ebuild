@@ -11,7 +11,7 @@ DESCRIPTION="Perl extension for 32 bit Jenkins Hashing Algorithm"
 
 LICENSE="Artistic-2"
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 
 RDEPEND="
 	virtual/perl-Exporter

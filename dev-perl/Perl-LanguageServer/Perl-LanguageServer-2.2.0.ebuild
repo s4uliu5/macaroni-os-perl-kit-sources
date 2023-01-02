@@ -8,7 +8,7 @@ inherit perl-module
 DESCRIPTION="Language Server and Debug Protocol Adapter for Perl"
 LICENSE="Artistic-2"
 SLOT="0"
-KEYWORDS="~amd64"
+KEYWORDS="*"
 IUSE="test"
 RESTRICT="!test? ( test )"
 

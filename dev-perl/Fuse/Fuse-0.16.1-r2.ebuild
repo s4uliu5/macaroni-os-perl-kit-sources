@@ -9,7 +9,7 @@ DESCRIPTION="Fuse module for perl"
 
 SLOT="0"
 LICENSE="LGPL-2.1"
-KEYWORDS="amd64 x86"
+KEYWORDS="*"
 IUSE="test"
 RESTRICT="!test? ( test )"
 

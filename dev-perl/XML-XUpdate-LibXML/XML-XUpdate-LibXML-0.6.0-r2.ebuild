@@ -7,7 +7,7 @@ inherit perl-module
 
 DESCRIPTION="Process XUpdate commands over an XML document"
 SLOT="0"
-KEYWORDS="~alpha amd64 ~ia64 ~ppc sparc x86"
+KEYWORDS="*"
 
 RDEPEND="
 	>=dev-perl/XML-LibXML-1.610.0

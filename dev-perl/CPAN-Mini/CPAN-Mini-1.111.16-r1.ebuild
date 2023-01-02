@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Create a minimal mirror of CPAN"
 
 SLOT="0"
-KEYWORDS="amd64 x86"
+KEYWORDS="*"
 
 RDEPEND="
 	virtual/perl-Carp

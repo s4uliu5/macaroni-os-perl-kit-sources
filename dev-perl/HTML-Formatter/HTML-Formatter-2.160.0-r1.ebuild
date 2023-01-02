@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Base class for HTML Formatters"
 
 SLOT="0"
-KEYWORDS="amd64 ppc x86"
+KEYWORDS="*"
 
 RDEPEND="
 	virtual/perl-Carp

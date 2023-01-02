@@ -8,7 +8,7 @@ inherit perl-module
 
 DESCRIPTION="Encoding and decoding of base32 strings"
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 IUSE="test"
 RESTRICT="!test? ( test )"
 

@@ -8,7 +8,7 @@ inherit perl-module
 
 DESCRIPTION="Address-family independent name resolving functions"
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 
 RDEPEND="
 	virtual/perl-Exporter

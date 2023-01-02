@@ -10,7 +10,7 @@ inherit perl-module
 DESCRIPTION='Support for creating standard "inside-out" classes'
 
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 
 RDEPEND="
 	virtual/perl-Data-Dumper

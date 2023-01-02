@@ -10,4 +10,4 @@ DESCRIPTION="Perl module for manipulating the passwd and shadow files"
 
 LICENSE="Artistic" # ???
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"

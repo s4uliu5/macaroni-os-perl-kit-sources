@@ -8,7 +8,7 @@ inherit perl-module
 
 DESCRIPTION="process runner with RAII pattern"
 SLOT="0"
-KEYWORDS="~amd64 ~ppc ~x86"
+KEYWORDS="*"
 
 RDEPEND="
 	>=dev-perl/Class-Accessor-Lite-0.50.0

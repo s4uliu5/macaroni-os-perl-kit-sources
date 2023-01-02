@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Utility functions to request RFC3161 timestamps"
 
 SLOT="0"
-KEYWORDS="~amd64"
+KEYWORDS="*"
 
 RDEPEND="
 	dev-perl/Alien-OpenSSL

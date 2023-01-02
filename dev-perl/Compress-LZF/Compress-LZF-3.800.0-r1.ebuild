@@ -10,7 +10,7 @@ DESCRIPTION="extremely light-weight Lempel-Ziv-Free compression"
 # lzfP.h for BSD/GPL2+
 LICENSE="|| ( Artistic GPL-1+ ) || ( BSD-2 GPL-2+ )"
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 
 BDEPEND="virtual/perl-ExtUtils-MakeMaker"
 

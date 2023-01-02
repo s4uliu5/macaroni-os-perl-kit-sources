@@ -10,7 +10,7 @@ inherit perl-module
 DESCRIPTION="Interactively prompt for user input"
 
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 
 RDEPEND="
 	virtual/perl-IO

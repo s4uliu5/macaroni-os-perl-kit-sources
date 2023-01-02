@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Glue object frameworks together transparently"
 
 SLOT="0"
-KEYWORDS="~alpha amd64 ~ia64 ppc sparc x86"
+KEYWORDS="*"
 IUSE="test"
 RESTRICT="!test? ( test )"
 

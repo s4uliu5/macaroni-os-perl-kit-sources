@@ -10,7 +10,7 @@ DESCRIPTION="Make your object constructors blow up on unknown attributes"
 
 LICENSE="Artistic-2"
 SLOT="0"
-KEYWORDS="amd64 ~x86"
+KEYWORDS="*"
 
 RDEPEND="
 	>=dev-perl/Moose-0.940.0

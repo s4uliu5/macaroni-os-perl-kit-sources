@@ -9,6 +9,6 @@ inherit perl-module
 DESCRIPTION="Additional utils for Perl symbols manipulation"
 
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 
 BDEPEND="dev-perl/Module-Build"

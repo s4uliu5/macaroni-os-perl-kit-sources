@@ -10,7 +10,7 @@ inherit perl-module
 DESCRIPTION="Inter-Kernel Communication for POE"
 
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 IUSE="examples"
 
 RDEPEND="

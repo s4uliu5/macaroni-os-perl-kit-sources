@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Minimalistic data validation"
 
 SLOT="0"
-KEYWORDS="~amd64 ~ppc ~x86"
+KEYWORDS="*"
 
 RDEPEND="
 	>=dev-perl/List-MoreUtils-0.330.0

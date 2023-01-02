@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Perl module to calculate Fast Fourier Transforms"
 
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 
 RDEPEND="
 	virtual/perl-XSLoader

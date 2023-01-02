@@ -8,7 +8,7 @@ inherit perl-module
 
 DESCRIPTION="Support XML::Compile related regression testing"
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 
 RDEPEND="
 	>=dev-perl/Log-Report-0.170.0

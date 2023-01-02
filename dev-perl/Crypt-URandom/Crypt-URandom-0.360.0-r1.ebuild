@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Provide non blocking randomness"
 
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 
 RDEPEND="
 	virtual/perl-Carp

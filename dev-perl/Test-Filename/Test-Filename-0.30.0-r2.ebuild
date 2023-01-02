@@ -8,7 +8,7 @@ inherit perl-module
 
 DESCRIPTION="Portable filename comparison"
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 LICENSE="Apache-2.0"
 IUSE="test"
 RESTRICT="!test? ( test )"

@@ -10,7 +10,7 @@ DESCRIPTION="Reverse-proxy load balancer and webserver"
 HOMEPAGE="http://www.danga.com/perlbal/"
 
 SLOT="0"
-KEYWORDS="~amd64 ~ppc ~x86"
+KEYWORDS="*"
 
 RDEPEND="
 	dev-perl/libwww-perl

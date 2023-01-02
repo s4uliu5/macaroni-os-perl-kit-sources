@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Easy aliasing of methods and attributes in Moose"
 
 SLOT="0"
-KEYWORDS="~amd64 ~x86 ~x64-macos"
+KEYWORDS="*"
 
 RDEPEND="
 	>=dev-perl/Moose-1.90.0

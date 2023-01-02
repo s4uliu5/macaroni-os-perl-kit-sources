@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="An XS implementation of POE::Loop, using poll(2)"
 
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 
 RDEPEND="
 	>=dev-perl/POE-1.287.0

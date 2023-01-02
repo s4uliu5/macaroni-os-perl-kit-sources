@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="OAuth protocol support"
 
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 
 RDEPEND="
 	>=dev-perl/Class-Accessor-0.31

@@ -10,7 +10,7 @@ DESCRIPTION="Query a Google SafeBrowsing table"
 
 SLOT="0"
 LICENSE="Apache-2.0"
-KEYWORDS="amd64 ppc x86"
+KEYWORDS="*"
 
 RDEPEND="dev-perl/URI
 	>=virtual/perl-Math-BigInt-1.87

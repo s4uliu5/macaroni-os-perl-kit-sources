@@ -10,7 +10,7 @@ inherit perl-module
 DESCRIPTION="Use tied scalars as timers"
 
 SLOT="0"
-KEYWORDS="~amd64"
+KEYWORDS="*"
 
 RDEPEND=""
 BDEPEND="test? ( virtual/perl-Time-HiRes )"

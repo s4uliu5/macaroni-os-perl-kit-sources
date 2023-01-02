@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Sphinx search engine configuration file read/modify/write"
 
 SLOT="0"
-KEYWORDS="~amd64 ~ppc ~ppc64 ~x86"
+KEYWORDS="*"
 
 RDEPEND="
 	virtual/perl-Carp

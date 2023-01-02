@@ -11,7 +11,7 @@ inherit perl-module
 DESCRIPTION="Binary Data Conversion using C Types"
 
 SLOT="0"
-KEYWORDS="amd64 x86"
+KEYWORDS="*"
 LICENSE="|| ( GPL-1+ Artistic ) BSD"
 
 # bison >= 1.31?

@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Converts HTML to text with tables intact"
 
 SLOT="0"
-KEYWORDS="amd64"
+KEYWORDS="*"
 
 RDEPEND="
 	dev-perl/HTML-Formatter

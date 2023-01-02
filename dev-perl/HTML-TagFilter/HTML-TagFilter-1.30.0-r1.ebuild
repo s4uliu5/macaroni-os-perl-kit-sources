@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="A fine-grained html-filter, xss-blocker and mailto-obfuscator"
 
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 
 RDEPEND="
 	dev-perl/HTML-Parser

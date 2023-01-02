@@ -9,7 +9,7 @@ inherit perl-module
 
 DESCRIPTION="A pluggable, multilingual handler driven problem reporting system"
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 
 RDEPEND="
 	>=dev-perl/Devel-GlobalDestruction-0.90.0

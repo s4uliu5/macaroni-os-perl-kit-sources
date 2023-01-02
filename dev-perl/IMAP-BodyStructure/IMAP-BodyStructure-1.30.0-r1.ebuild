@@ -11,7 +11,7 @@ DESCRIPTION="IMAP4-compatible BODYSTRUCTURE and ENVELOPE parser"
 LICENSE="GPL-3"
 
 SLOT="0"
-KEYWORDS="~amd64"
+KEYWORDS="*"
 
 BDEPEND="
 	>=dev-perl/Module-Build-0.380.0

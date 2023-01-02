@@ -10,7 +10,7 @@ inherit perl-module
 DESCRIPTION="Asynchronous Input/Output"
 
 SLOT="0"
-KEYWORDS="amd64 ~arm64 ~ppc x86"
+KEYWORDS="*"
 
 RDEPEND="
 	dev-perl/common-sense

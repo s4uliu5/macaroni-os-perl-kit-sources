@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Perl extension for getting MD5 sums for files and urls"
 
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 
 RDEPEND="
 	virtual/perl-Digest-MD5

@@ -10,7 +10,7 @@ DESCRIPTION="atexit() function to register exit-callbacks"
 
 LICENSE="Artistic"
 SLOT="0"
-KEYWORDS="amd64 ~ia64 ppc sparc x86"
+KEYWORDS="*"
 
 RDEPEND="
 	virtual/perl-Exporter

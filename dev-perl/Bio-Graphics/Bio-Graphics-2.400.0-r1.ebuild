@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Generate images from Bio::Seq objects for visualization purposes"
 
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 IUSE=""
 
 RDEPEND="

@@ -8,7 +8,7 @@ inherit perl-module
 
 DESCRIPTION="throw HTTP-Errors as (Exception::Class-) Exceptions"
 SLOT="0"
-KEYWORDS="amd64 ~x86"
+KEYWORDS="*"
 IUSE="test"
 RESTRICT="!test? ( test )"
 RDEPEND="

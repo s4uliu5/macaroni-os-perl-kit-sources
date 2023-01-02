@@ -12,7 +12,7 @@ LICENSE="GPL-2+"
 # under the same terms as Tony's original module
 # Mail::Message::Attachment::Stripper
 SLOT="0"
-KEYWORDS="amd64 ppc ppc64 x86"
+KEYWORDS="*"
 IUSE="test"
 RESTRICT="!test? ( test )"
 

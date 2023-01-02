@@ -8,7 +8,7 @@ inherit perl-module
 
 DESCRIPTION="Check password strength and generate password using passwdqc"
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 
 RDEPEND="
 	virtual/perl-Carp

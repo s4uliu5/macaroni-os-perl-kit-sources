@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Generate syntax-hightlighted HTML for Perl using PPI"
 
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 
 RDEPEND="
 	>=dev-perl/CSS-Tiny-1.100.0

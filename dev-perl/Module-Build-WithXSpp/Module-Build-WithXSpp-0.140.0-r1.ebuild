@@ -8,7 +8,7 @@ inherit perl-module
 
 DESCRIPTION="XS++ enhanced flavour of Module::Build"
 SLOT="0"
-KEYWORDS="~amd64 x86"
+KEYWORDS="*"
 
 RDEPEND="
 	>=dev-perl/ExtUtils-CppGuess-0.40.0

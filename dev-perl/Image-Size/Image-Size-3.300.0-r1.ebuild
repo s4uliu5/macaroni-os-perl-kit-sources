@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="A library to extract height/width from images"
 
 SLOT="0"
-KEYWORDS="amd64 ppc ppc64 x86"
+KEYWORDS="*"
 IUSE="test"
 RESTRICT="!test? ( test )"
 

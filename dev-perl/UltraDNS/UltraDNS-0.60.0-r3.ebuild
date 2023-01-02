@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Client API for the NeuStar UltraDNS Transaction Protocol"
 
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 
 RDEPEND=">=dev-perl/Net-SSLeay-1.350.0
 	dev-perl/Test-Exception

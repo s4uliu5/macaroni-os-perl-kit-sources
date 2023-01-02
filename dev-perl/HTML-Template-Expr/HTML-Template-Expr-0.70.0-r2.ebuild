@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="HTML::Template extension adding expression support"
 
 SLOT="0"
-KEYWORDS="amd64 x86"
+KEYWORDS="*"
 
 RDEPEND="
 	>=dev-perl/HTML-Template-2.800.0

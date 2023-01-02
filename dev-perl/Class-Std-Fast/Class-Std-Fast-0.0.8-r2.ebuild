@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Faster but less secure than Class::Std"
 
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="*"
 IUSE="test"
 RESTRICT="!test? ( test )"
 

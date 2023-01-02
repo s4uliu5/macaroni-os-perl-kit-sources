@@ -9,7 +9,7 @@ inherit perl-module
 DESCRIPTION="Easy access to any pastebin"
 
 SLOT="0"
-KEYWORDS="~amd64 ~arm ~ppc ~x86"
+KEYWORDS="*"
 IUSE="+pastebin +browser clipboard gitlab test"
 RESTRICT="!test? ( test )"
 

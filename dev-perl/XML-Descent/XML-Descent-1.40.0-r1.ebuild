@@ -8,7 +8,7 @@ inherit perl-module
 
 DESCRIPTION="Recursive decent XML parsing"
 SLOT="0"
-KEYWORDS="amd64 ~arm ~arm64 ~ppc64 ~riscv x86"
+KEYWORDS="*"
 
 RDEPEND="
 	dev-perl/XML-TokeParser
