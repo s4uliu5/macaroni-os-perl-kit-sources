@@ -70,6 +70,9 @@ case ${EAPI} in
 			die "PERL_EXPORT_PHASE_FUNCTIONS is banned."
 		fi
 
+		IUSE="test"
+		RESTRICT="!test? ( test )"
+
 		EXPORT_FUNCTIONS ${PERL_EXPF}
 		;;
 	*)
