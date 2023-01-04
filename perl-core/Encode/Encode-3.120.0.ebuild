@@ -11,4 +11,7 @@ DESCRIPTION="Character encodings in Perl"
 SLOT="0"
 KEYWORDS="*"
 
-PATCHES=( "${FILESDIR}"/gentoo_enc2xs.diff )
+PATCHES=(
+	"${FILESDIR}"/${P}-Werror.patch
+	"${FILESDIR}"/gentoo_enc2xs.diff
+)
