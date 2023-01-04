@@ -20,15 +20,16 @@ RDEPEND="app-text/opensp
 	dev-perl/Locale-gettext
 	dev-perl/Pod-Parser
 	dev-perl/SGMLSpm
+	dev-perl/Syntax-Keyword-Try
 	dev-perl/TermReadKey
 	dev-perl/Text-WrapI18N
 	dev-perl/Unicode-LineBreak
 	dev-perl/YAML-Tiny
-	dev-perl/Module-Build
 	sys-devel/gettext"
 DEPEND="${RDEPEND}"
 BDEPEND="app-text/docbook-xml-dtd:4.1.2
 	app-text/docbook-xsl-stylesheets
+	dev-perl/Module-Build
 	sys-devel/gettext
 	test? (
 		app-text/docbook-sgml-dtd:4.1
